@@ -71,16 +71,6 @@ typedef uint32_t SDL_CCM_Inst;
 	/** Maximum */
 #define SDL_CCM_MAX_INSTANCE  (SDL_R5SS0_CCM + 1U)
 
-/**
- *
- * \brief   This API is used to get the base address of the instance.
- *
- */
-
-static uint32_t SDL_CCM_baseAddress[SDL_CCM_MAX_INSTANCE] =
-{
-	SDL_R5SS0_CCMR_U_BASE,
-};
 
 #ifdef __cplusplus
 }

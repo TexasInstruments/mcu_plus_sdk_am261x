@@ -1,6 +1,5 @@
 var NAVTREEINDEX53 =
 {
-"group__SDL__MCU__MCU__ARMSS__CCMR5__API.html#gga5ebcce494ca8beb9590f3033c6548bbeae1f03f2e7ce1f24f6574412b8b2fd3a1":[19,6,0,1,1,2],
 "group__SDL__MCU__MCU__ARMSS__CCMR5__API.html#gga9b49d9a3da51b507f3683c121288b98ca151152f92ac50a081e182e696f19d645":[19,6,0,1,0,3],
 "group__SDL__MCU__MCU__ARMSS__CCMR5__API.html#gga9b49d9a3da51b507f3683c121288b98ca5831dad55cbd8a392dcaa2b059b0d0ac":[19,6,0,1,0,2],
 "group__SDL__MCU__MCU__ARMSS__CCMR5__API.html#gga9b49d9a3da51b507f3683c121288b98ca5af9eee8d4f78cb635c583744be50df7":[19,6,0,1,0,1],
@@ -219,12 +218,12 @@ var NAVTREEINDEX53 =
 "group__SDL__RTI__FUNCTION.html#ga0e3f1dc0d83e79da9d5d91f1e213f6e0":[19,6,8,2,3],
 "group__SDL__RTI__FUNCTION.html#ga52ddabc9295827c36f8945c977779f13":[19,5,1,2,5],
 "group__SDL__RTI__FUNCTION.html#ga52ddabc9295827c36f8945c977779f13":[19,6,8,2,5],
-"group__SDL__RTI__FUNCTION.html#ga60126dc79ffab968059a4d4b408dc820":[19,5,1,2,4],
 "group__SDL__RTI__FUNCTION.html#ga60126dc79ffab968059a4d4b408dc820":[19,6,8,2,4],
-"group__SDL__RTI__FUNCTION.html#ga740da1af29276038e1cfd264f61f002f":[19,6,8,2,6],
+"group__SDL__RTI__FUNCTION.html#ga60126dc79ffab968059a4d4b408dc820":[19,5,1,2,4],
 "group__SDL__RTI__FUNCTION.html#ga740da1af29276038e1cfd264f61f002f":[19,5,1,2,6],
-"group__SDL__RTI__FUNCTION.html#ga9d0a7581878f65bb8ed3f3c4846a9ced":[19,6,8,2,2],
+"group__SDL__RTI__FUNCTION.html#ga740da1af29276038e1cfd264f61f002f":[19,6,8,2,6],
 "group__SDL__RTI__FUNCTION.html#ga9d0a7581878f65bb8ed3f3c4846a9ced":[19,5,1,2,2],
+"group__SDL__RTI__FUNCTION.html#ga9d0a7581878f65bb8ed3f3c4846a9ced":[19,6,8,2,2],
 "group__SDL__RTI__FUNCTION.html#gaa7603e25174a8b3c5ed120f49edc3d9d":[19,5,1,2,1],
 "group__SDL__RTI__FUNCTION.html#gaa7603e25174a8b3c5ed120f49edc3d9d":[19,6,8,2,1],
 "group__SDL__RTI__FUNCTION.html#gaeb97a10085312dea93779234f57e789c":[19,6,8,2,0],
@@ -249,5 +248,6 @@ var NAVTREEINDEX53 =
 "group__SDL__STC__FUNCTIONS.html#ga879921343c92765e9ded6943670d3a76":[19,6,9,0,2,2],
 "group__SDL__STC__FUNCTIONS.html#gaadb78ae9b3e78e87c0a525881a035fcc":[19,6,9,0,2,1],
 "group__SDL__STC__FUNCTIONS.html#gabfcb93c5dfac79a4feb8b17ee09cf74b":[19,6,9,0,2,6],
-"group__SDL__STC__FUNCTIONS.html#gac48218d874da7b6efde6f6198cc16542":[19,6,9,0,2,5]
+"group__SDL__STC__FUNCTIONS.html#gac48218d874da7b6efde6f6198cc16542":[19,6,9,0,2,5],
+"group__SDL__STC__FUNCTIONS.html#gaf5e0d67ad203777e50868f56908684e1":[19,6,9,0,2,7]
 };

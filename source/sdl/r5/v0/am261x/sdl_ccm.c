@@ -43,6 +43,13 @@
 /*                             Global Variables                               */
 /* ========================================================================== */
 volatile bool Erroresm = false;
+/**
+ * \brief   This API is used to get the base address of the instance.
+ */
+static const uint32_t SDL_CCM_baseAddress[SDL_CCM_MAX_INSTANCE] =
+{
+    SDL_R5SS0_CCMR_U_BASE,
+};
 /* ========================================================================== */
 /*                             Macros                                 */
 /* ========================================================================== */

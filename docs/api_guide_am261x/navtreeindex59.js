@@ -1,6 +1,5 @@
 var NAVTREEINDEX59 =
 {
-"structCpswAle__PortBcastMcastRateLimitParams.html#aaba20a2763af0ba580c44f8808251be5":[19,4,0,1,0,22,3],
 "structCpswAle__PortBcastMcastRateLimitParams.html#aacdb7a24ab98d187c5b1fa3cac8427e5":[19,4,0,1,0,22,4],
 "structCpswAle__PortCfg.html":[19,4,0,1,0,47],
 "structCpswAle__PortCfg.html#a81cf2dcb7080fcf047d5f9b1c5c222f1":[19,4,0,1,0,47,2],
@@ -249,5 +248,6 @@ var NAVTREEINDEX59 =
 "structCpswStats__HostPort__2g.html#a168b0417d4f1921e3232c52be244d3e9":[19,4,0,9,0,0,12],
 "structCpswStats__HostPort__2g.html#a226763758f71b4a33a832838a5609b2c":[19,4,0,9,0,0,16],
 "structCpswStats__HostPort__2g.html#a284b7d8e13b79da840b33c2936dcb270":[19,4,0,9,0,0,35],
-"structCpswStats__HostPort__2g.html#a35d2f53eb224a401a08e03a5d3cb079c":[19,4,0,9,0,0,22]
+"structCpswStats__HostPort__2g.html#a35d2f53eb224a401a08e03a5d3cb079c":[19,4,0,9,0,0,22],
+"structCpswStats__HostPort__2g.html#a375f6e7a6b73e3e44564561332cb6194":[19,4,0,9,0,0,54]
 };

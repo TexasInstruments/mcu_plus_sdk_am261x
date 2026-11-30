@@ -8,6 +8,5 @@ var group__SDL__CCM__MODULE =
     [ "ESM_INSTANCE", "group__SDL__CCM__MODULE.html#ga311cc8d9619e2a3d97defa815ccc5651", null ],
     [ "SDL_R5SS0_CCM", "group__SDL__CCM__MODULE.html#ga2b0a86935845dc94efa86c9f1e96ba05", null ],
     [ "SDL_CCM_MAX_INSTANCE", "group__SDL__CCM__MODULE.html#ga441635ee72f044eef0d0efb2deae9aad", null ],
-    [ "SDL_CCM_Inst", "group__SDL__CCM__MODULE.html#ga82f7d8174d7297a0e55938269813e25f", null ],
-    [ "SDL_CCM_baseAddress", "group__SDL__CCM__MODULE.html#ga89f548e87583ce676b4586ffb21c785d", null ]
+    [ "SDL_CCM_Inst", "group__SDL__CCM__MODULE.html#ga82f7d8174d7297a0e55938269813e25f", null ]
 ];

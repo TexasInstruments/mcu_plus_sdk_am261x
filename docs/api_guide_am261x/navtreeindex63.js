@@ -1,6 +1,5 @@
 var NAVTREEINDEX63 =
 {
-"structEnetQ.html#ad7175db4dec96f857742561e585fd70a":[19,4,0,7,1,3],
 "structEnetQ.html#ae652e20f61360d94c329713de4406231":[19,4,0,7,1,0],
 "structEnetQ__Node.html":[19,4,0,7,0],
 "structEnetQ__Node.html#a6002e45357c59caf2afdc0eb34107f21":[19,4,0,7,0,0],
@@ -249,5 +248,6 @@ var NAVTREEINDEX63 =
 "structFlash__NandConfig.html#a303a8c58aaac6b17b891e6e675ab0f6d":[19,1,1,0,12],
 "structFlash__NandConfig.html#a41cf4d4568b4b04f11d180b297d6673c":[19,1,1,0,6],
 "structFlash__NandConfig.html#a5bf41e1e7181d922bb7f31ff24dec4e6":[19,1,1,0,3],
-"structFlash__NandConfig.html#a5e22b8ea43397f302a338df558f40487":[19,1,1,0,10]
+"structFlash__NandConfig.html#a5e22b8ea43397f302a338df558f40487":[19,1,1,0,10],
+"structFlash__NandConfig.html#a7379c773feff9d3d9ffc369ef9c9717d":[19,1,1,0,4]
 };

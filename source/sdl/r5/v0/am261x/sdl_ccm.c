@@ -43,6 +43,7 @@
 /*                             Global Variables                               */
 /* ========================================================================== */
 volatile bool Erroresm = false;
+volatile SDL_CCM_Inst CCMInstance = 0u;
 /**
  * \brief   This API is used to get the base address of the instance.
  */
@@ -135,7 +136,7 @@ static int32_t SDL_CCM_CheckSelfTestErrorSource(SDL_CCM_MonitorType *monitorType
     int32_t retVal = SDL_PASS;
 
     /* Read status register of CPU output compare block  */
-    (void)SDL_armR5ReadCCMRegister (BASEADDRESS,
+    (void)SDL_armR5ReadCCMRegister (SDL_CCM_baseAddress[CCMInstance],
                                            SDL_MCU_ARMSS_CCMR5_CCMSR1_REGID,
                                            &statusValue,
                                            NULL);
@@ -146,7 +147,7 @@ static int32_t SDL_CCM_CheckSelfTestErrorSource(SDL_CCM_MonitorType *monitorType
         } else {
 
             /* Read status register of VIM compare block  */
-            (void)SDL_armR5ReadCCMRegister (BASEADDRESS,
+            (void)SDL_armR5ReadCCMRegister (SDL_CCM_baseAddress[CCMInstance],
                                                    SDL_MCU_ARMSS_CCMR5_CCMSR2_REGID,
                                                    &statusValue,
                                                    NULL);
@@ -156,7 +157,7 @@ static int32_t SDL_CCM_CheckSelfTestErrorSource(SDL_CCM_MonitorType *monitorType
              } else {
 
                  /* Read status register of Inactivity monitor block  */
-                 (void)SDL_armR5ReadCCMRegister (BASEADDRESS,
+                 (void)SDL_armR5ReadCCMRegister (SDL_CCM_baseAddress[CCMInstance],
                                                         SDL_MCU_ARMSS_CCMR5_CCMSR3_REGID,
                                                         &statusValue,
                                                         NULL);
@@ -322,7 +323,7 @@ static int32_t SDL_CCM_ESM_callBackFunction (SDL_ESM_Inst instance, SDL_ESM_IntT
 
     /* Read polarity convert register */
     /* Read status register 1 */
-    retVal = SDL_armR5ReadCCMRegister (SDL_CCM_baseAddress[0],
+    retVal = SDL_armR5ReadCCMRegister (SDL_CCM_baseAddress[CCMInstance],
                                         SDL_MCU_ARMSS_CCMR5_POLCNTRL_REGID,
                                         &polarityRegValue,
                                         NULL);
@@ -331,7 +332,7 @@ static int32_t SDL_CCM_ESM_callBackFunction (SDL_ESM_Inst instance, SDL_ESM_IntT
         if(polarityRegValue != (uint32_t)0U)
         {
             /* If polarity reverted; switch back to 0 */
-                    (void)SDL_armR5ConfigureCCMRegister(SDL_CCM_baseAddress[0],
+                    (void)SDL_armR5ConfigureCCMRegister(SDL_CCM_baseAddress[CCMInstance],
                                                        SDL_MCU_ARMSS_CCMR5_POLCNTRL_REGID,
                                                        0u,
                                                            NULL);
@@ -357,7 +358,7 @@ static int32_t SDL_CCM_ESM_callBackFunction (SDL_ESM_Inst instance, SDL_ESM_IntT
     if (retVal == SDL_PASS)
     {
         /* Read status register 1 */
-        (void)SDL_armR5ReadCCMRegister (SDL_CCM_baseAddress[0],
+        (void)SDL_armR5ReadCCMRegister (SDL_CCM_baseAddress[CCMInstance],
                                                monitorTypeStatusRegister,
                                                &status,
                                                NULL);
@@ -370,7 +371,7 @@ static int32_t SDL_CCM_ESM_callBackFunction (SDL_ESM_Inst instance, SDL_ESM_IntT
     {
         /* Read polarity convert register */
          /* Read status register 1 */
-         retVal = SDL_armR5ReadCCMRegister (SDL_CCM_baseAddress[0],
+         retVal = SDL_armR5ReadCCMRegister (SDL_CCM_baseAddress[CCMInstance],
                                                 monitorTypeKeyRegister,
                                                 &keyRegValue,
                                                 NULL);
@@ -381,13 +382,13 @@ static int32_t SDL_CCM_ESM_callBackFunction (SDL_ESM_Inst instance, SDL_ESM_IntT
         if (keyRegValue == (uint32_t)SDL_MCU_ARMSS_CCMR5_MKEY_SELF_TEST_MODE)
         {
             /* Switch it back to active mode */
-            (void)SDL_armR5ConfigureCCMRegister(SDL_CCM_baseAddress[0],
+            (void)SDL_armR5ConfigureCCMRegister(SDL_CCM_baseAddress[CCMInstance],
                                                        monitorTypeKeyRegister,
                                                        ((uint32_t)SDL_MCU_ARMSS_CCMR5_MKEY_CMP_MODE_ACTIVE),
                                                        NULL);
         }
             /* Clear status register */
-        retVal = SDL_armR5ConfigureCCMRegister (SDL_CCM_baseAddress[0],
+        retVal = SDL_armR5ConfigureCCMRegister (SDL_CCM_baseAddress[CCMInstance],
                                                        monitorTypeStatusRegister,
                                                        status,
                                                     NULL);
@@ -729,6 +730,7 @@ int32_t SDL_CCM_selfTest (SDL_CCM_Inst instance,
     }
     else
     {
+        CCMInstance = instance;
         /* Get the Key register for the monitor type */
         sdlResult = SDL_CCM_getMonitorKeyRegister(monitorType, &monitorTypeKeyRegister);
     }

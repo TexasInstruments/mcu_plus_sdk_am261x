@@ -915341,3 +915341,35 @@ Date:   Tue Dec 1 18:59:19 2026 +0530
  source/sdl/mcrc/v0/soc/awr294x/sdl_mcrc_soc.h                     | 4 ++--
  9 files changed, 18 insertions(+), 18 deletions(-)
 
+========================================
+Changes from build on 2026-12-03 21:54:54
+Previous commit: 678dcdbaae5f9f77bd53d353bbff37527183dc32
+Current commit: a3daf4c57463b2cde633bdfc782827554dfa8b22
+========================================
+
+commit a3daf4c57463b2cde633bdfc782827554dfa8b22
+Author: Rajesh Chinnasamy <rajesh.chinnasamy@ti.com>
+Date:   Tue Dec 1 16:10:55 2026 +0530
+
+    am26xx/am273x/awr294x: ccm: move global variable
+    
+     - moved/updated the global variable to source file from header
+       file to avoid new copy for each source file where header file
+       is included.
+     - Updated testcases accordingly
+    
+    Fixes: PROC_SDL-10284
+    
+    Signed-off-by: Rajesh Chinnasamy <rajesh.chinnasamy@ti.com>
+
+ source/sdl/r5/v0/am261x/sdl_ccm.c           | 20 +++++++++++---------
+ source/sdl/r5/v0/am273x/sdl_ccm.c           | 27 ++++++++++++++++++---------
+ source/sdl/r5/v0/am273x/sdl_soc_ccm.h       | 11 -----------
+ source/sdl/r5/v0/awr294x/sdl_ccm.c          | 27 ++++++++++++++++++---------
+ source/sdl/r5/v0/awr294x/sdl_soc_ccm.h      | 11 -----------
+ test/sdl/ccm/ccm_ip_test/ccm_ip_api_test.c  | 50 ++++++++++++++++++++++++++++++++------------------
+ test/sdl/ccm/ccm_ip_test/ccm_ip_err_test.c  | 18 +++++++++---------
+ test/sdl/ccm/ccm_ip_test/ccm_ip_test_main.h |  1 +
+ test/sdl/ccm/ccm_ip_test/ccm_sdl_err_test.c |  8 ++++----
+ 9 files changed, 93 insertions(+), 80 deletions(-)
+

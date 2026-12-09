@@ -1,5 +1,10 @@
 var NAVTREEINDEX36 =
 {
+"group__DRV__GPMC__MODULE.html#gga21cb8b9e8e6bca14ceab4ff9840a4005a091b64be9e2eaf6e5f31e5774bd4edd1":[19,7,16,75,2],
+"group__DRV__GPMC__MODULE.html#gga21cb8b9e8e6bca14ceab4ff9840a4005a8ba56145b5210c19fefdaf23c49c5162":[19,7,16,75,0],
+"group__DRV__GPMC__MODULE.html#gga21cb8b9e8e6bca14ceab4ff9840a4005ad9bf5ef67d03d5d83ecc4b9dc4f6689c":[19,7,16,75,1],
+"group__DRV__GPMC__MODULE.html#gga21cb8b9e8e6bca14ceab4ff9840a4005aed5129c347da54283c0e02e0a86e3650":[19,7,16,75,3],
+"group__DRV__GPMC__MODULE.html#gga2b83da0eea0cc36bb990f7f45af61d04a12f3f0ca06ee305e3b45a854fb4e8279":[19,7,16,76,3],
 "group__DRV__GPMC__MODULE.html#gga2b83da0eea0cc36bb990f7f45af61d04a1e7fcaf9cbfd3e6ad3446c6df372c4b2":[19,7,16,76,5],
 "group__DRV__GPMC__MODULE.html#gga2b83da0eea0cc36bb990f7f45af61d04a3969ce0b6b47e01c6a0b6c0ce1c2721f":[19,7,16,76,1],
 "group__DRV__GPMC__MODULE.html#gga2b83da0eea0cc36bb990f7f45af61d04a47ac8e294c20f2d16a567f3d0fa5145a":[19,7,16,76,0],
@@ -244,10 +249,5 @@ var NAVTREEINDEX36 =
 "group__DRV__I2C__LLD__MODULE.html#ga8b9cbea0b5173f4fc60576dad01f3006":[19,7,20,19],
 "group__DRV__I2C__LLD__MODULE.html#ga8d7faacd3a73516205bce33c2923987c":[19,7,20,70],
 "group__DRV__I2C__LLD__MODULE.html#ga8e576dcf8ccde1730ba05d56b7380d83":[19,7,20,42],
-"group__DRV__I2C__LLD__MODULE.html#ga9030cd9ad5e227e68d7d9a4d425f6083":[19,7,20,90],
-"group__DRV__I2C__LLD__MODULE.html#ga914692b73c08c5b4f416c99bbba1b1df":[19,7,20,13],
-"group__DRV__I2C__LLD__MODULE.html#ga918ec6d6e352cb350c332342164755e3":[19,7,20,83],
-"group__DRV__I2C__LLD__MODULE.html#ga92e02fb5966f148032b609acb9050beb":[19,7,20,66],
-"group__DRV__I2C__LLD__MODULE.html#ga9331a13f3ad2559791ee1ab52217787c":[19,7,20,92],
-"group__DRV__I2C__LLD__MODULE.html#ga937d7e6dff3cdadb02df1daeb8280e52":[19,7,20,77]
+"group__DRV__I2C__LLD__MODULE.html#ga9030cd9ad5e227e68d7d9a4d425f6083":[19,7,20,90]
 };

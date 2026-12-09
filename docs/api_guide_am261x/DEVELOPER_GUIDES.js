@@ -86,6 +86,12 @@ var DEVELOPER_GUIDES =
       [ "Reference Example", "PSRAM_133MHZ_MODE2_GUIDE.html#autotoc_md752", null ],
       [ "Summary Checklist", "PSRAM_133MHZ_MODE2_GUIDE.html#autotoc_md754", null ]
     ] ],
+    [ "Using ISSI PSRAM with MCU+ SDK on AM261x", "ISSI_PSRAM_GUIDE.html", [
+      [ "Overview", "ISSI_PSRAM_GUIDE.html#autotoc_md755", null ],
+      [ "Selecting the ISSI PSRAM in SysConfig", "ISSI_PSRAM_GUIDE.html#autotoc_md757", null ],
+      [ "Resetting the PSRAM using a GPIO", "ISSI_PSRAM_GUIDE.html#autotoc_md759", null ],
+      [ "Address translation", "ISSI_PSRAM_GUIDE.html#autotoc_md761", null ]
+    ] ],
     [ "Using SDK with Makefiles", "MAKEFILE_BUILD_PAGE.html", [
       [ "Introduction", "MAKEFILE_BUILD_PAGE.html#autotoc_md469", null ],
       [ "Enabling \"make\" in Windows", "MAKEFILE_BUILD_PAGE.html#autotoc_md470", null ],
@@ -292,34 +298,34 @@ var DEVELOPER_GUIDES =
       ] ]
     ] ],
     [ "Optishare", "OPTIFLASH_OPTISHARE.html", [
-      [ "Introduction", "OPTIFLASH_OPTISHARE.html#autotoc_md755", null ],
-      [ "Optishare (Summary)", "OPTIFLASH_OPTISHARE.html#autotoc_md756", null ],
-      [ "Problem Statement", "OPTIFLASH_OPTISHARE.html#autotoc_md757", null ],
-      [ "OptiShare as a solution", "OPTIFLASH_OPTISHARE.html#autotoc_md758", [
-        [ "Implementation", "OPTIFLASH_OPTISHARE.html#autotoc_md759", [
-          [ "Compile time", "OPTIFLASH_OPTISHARE.html#autotoc_md760", [
-            [ "To enable optishare in SDK example:", "OPTIFLASH_OPTISHARE.html#autotoc_md761", null ],
-            [ "To enable optishare in CCS", "OPTIFLASH_OPTISHARE.html#autotoc_md762", null ]
+      [ "Introduction", "OPTIFLASH_OPTISHARE.html#autotoc_md762", null ],
+      [ "Optishare (Summary)", "OPTIFLASH_OPTISHARE.html#autotoc_md763", null ],
+      [ "Problem Statement", "OPTIFLASH_OPTISHARE.html#autotoc_md764", null ],
+      [ "OptiShare as a solution", "OPTIFLASH_OPTISHARE.html#autotoc_md765", [
+        [ "Implementation", "OPTIFLASH_OPTISHARE.html#autotoc_md766", [
+          [ "Compile time", "OPTIFLASH_OPTISHARE.html#autotoc_md767", [
+            [ "To enable optishare in SDK example:", "OPTIFLASH_OPTISHARE.html#autotoc_md768", null ],
+            [ "To enable optishare in CCS", "OPTIFLASH_OPTISHARE.html#autotoc_md769", null ]
           ] ],
-          [ "Runtime", "OPTIFLASH_OPTISHARE.html#autotoc_md763", null ]
+          [ "Runtime", "OPTIFLASH_OPTISHARE.html#autotoc_md770", null ]
         ] ]
       ] ],
-      [ "How to Implement in a project", "OPTIFLASH_OPTISHARE.html#autotoc_md764", [
-        [ "Build System Changes", "OPTIFLASH_OPTISHARE.html#autotoc_md765", null ],
-        [ "Memory Map Changes", "OPTIFLASH_OPTISHARE.html#autotoc_md766", null ],
-        [ "MPU settings", "OPTIFLASH_OPTISHARE.html#autotoc_md767", null ],
-        [ "Shared Memory Specification File (mem_spec.json)", "OPTIFLASH_OPTISHARE.html#autotoc_md768", null ],
-        [ "Code Changes", "OPTIFLASH_OPTISHARE.html#autotoc_md769", null ]
+      [ "How to Implement in a project", "OPTIFLASH_OPTISHARE.html#autotoc_md771", [
+        [ "Build System Changes", "OPTIFLASH_OPTISHARE.html#autotoc_md772", null ],
+        [ "Memory Map Changes", "OPTIFLASH_OPTISHARE.html#autotoc_md773", null ],
+        [ "MPU settings", "OPTIFLASH_OPTISHARE.html#autotoc_md774", null ],
+        [ "Shared Memory Specification File (mem_spec.json)", "OPTIFLASH_OPTISHARE.html#autotoc_md775", null ],
+        [ "Code Changes", "OPTIFLASH_OPTISHARE.html#autotoc_md776", null ]
       ] ],
-      [ "Performance Of OptiShare", "OPTIFLASH_OPTISHARE.html#autotoc_md770", [
-        [ "Building MulticoreELF Binaries with Optishare", "OPTIFLASH_OPTISHARE.html#autotoc_md771", null ]
+      [ "Performance Of OptiShare", "OPTIFLASH_OPTISHARE.html#autotoc_md777", [
+        [ "Building MulticoreELF Binaries with Optishare", "OPTIFLASH_OPTISHARE.html#autotoc_md778", null ]
       ] ],
-      [ "Final Remark", "OPTIFLASH_OPTISHARE.html#autotoc_md772", null ]
+      [ "Final Remark", "OPTIFLASH_OPTISHARE.html#autotoc_md779", null ]
     ] ],
     [ "Enabling Optishare In CCS", "OPTIFLASH_OPTISHARE_CCS.html", [
-      [ "Introduction", "OPTIFLASH_OPTISHARE_CCS.html#autotoc_md773", null ],
-      [ "Enabling Optishare", "OPTIFLASH_OPTISHARE_CCS.html#autotoc_md774", null ],
-      [ "Building the Application", "OPTIFLASH_OPTISHARE_CCS.html#autotoc_md775", null ]
+      [ "Introduction", "OPTIFLASH_OPTISHARE_CCS.html#autotoc_md780", null ],
+      [ "Enabling Optishare", "OPTIFLASH_OPTISHARE_CCS.html#autotoc_md781", null ],
+      [ "Building the Application", "OPTIFLASH_OPTISHARE_CCS.html#autotoc_md782", null ]
     ] ],
     [ "How to add compiler generated sections for instrumentation binaries?", "INSTRUMENTED_APPLICATION_SPECIAL_SECTION_ADD.html", [
       [ "Introduction", "INSTRUMENTED_APPLICATION_SPECIAL_SECTION_ADD.html#autotoc_md675", [

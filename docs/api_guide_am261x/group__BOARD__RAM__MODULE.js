@@ -25,7 +25,10 @@ var group__BOARD__RAM__MODULE =
       [ "manufacturerId", "structRam__Attrs.html#a1cb18a104a4781563972bd7e03acdfbb", null ],
       [ "driverInstance", "structRam__Attrs.html#a558e86a917b8422c92539b970374e446", null ],
       [ "ramSize", "structRam__Attrs.html#a09fe085106292800bd7776eb50e7f6a9", null ],
-      [ "pageSize", "structRam__Attrs.html#ad08c8917440e8ef049654e8cba2b7382", null ]
+      [ "pageSize", "structRam__Attrs.html#ad08c8917440e8ef049654e8cba2b7382", null ],
+      [ "resetGpioEnable", "structRam__Attrs.html#aa6a1000e559835ee4046cf5a0e08a3b6", null ],
+      [ "resetGpioBase", "structRam__Attrs.html#a8a4de93ec78557ed6ca42b0b5d0168d9", null ],
+      [ "resetGpioPin", "structRam__Attrs.html#aa07c0d1d65661a57b188343313ed18c5", null ]
     ] ],
     [ "Ram_Fxns", "structRam__Fxns.html", [
       [ "openFxn", "structRam__Fxns.html#a86485f0bbe7884dd8f2832ffd3478d17", null ],

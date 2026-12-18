@@ -92,35 +92,35 @@ $(document).ready(function(){initNavTree('enetlld_performance.html',''); initRes
 </div><!--header-->
 <div class="contents">
 <div class="toc"><h3>Table of Contents</h3>
-<ul><li class="level1"><a href="#autotoc_md1431">Introduction</a></li>
-<li class="level1"><a href="#autotoc_md1432">Setup Details</a></li>
-<li class="level1"><a href="#autotoc_md1433">Library Memory Footprint - Cpsw, Lwip, Gptp</a><ul><li class="level2"><a href="#autotoc_md1434">Library Sizes - Per usecase (Without LTO)</a></li>
+<ul><li class="level1"><a href="#autotoc_md1482">Introduction</a></li>
+<li class="level1"><a href="#autotoc_md1483">Setup Details</a></li>
+<li class="level1"><a href="#autotoc_md1484">Library Memory Footprint - Cpsw, Lwip, Gptp</a><ul><li class="level2"><a href="#autotoc_md1485">Library Sizes - Per usecase (Without LTO)</a></li>
 </ul>
 </li>
-<li class="level1"><a href="#autotoc_md1435">Layer 2 Performance</a><ul><li class="level2"><a href="#autotoc_md1436">Configuration Details</a></li>
-<li class="level2"><a href="#autotoc_md1437">Layer 2 Latency</a><ul><li class="level3"><a href="#autotoc_md1438">Layer-2 Hardware Switching Latency for CPSW</a></li>
-<li class="level3"><a href="#autotoc_md1439">Test Setup</a></li>
-<li class="level3"><a href="#autotoc_md1440">CPSW Latency for RGMII</a></li>
+<li class="level1"><a href="#autotoc_md1486">Layer 2 Performance</a><ul><li class="level2"><a href="#autotoc_md1487">Configuration Details</a></li>
+<li class="level2"><a href="#autotoc_md1488">Layer 2 Latency</a><ul><li class="level3"><a href="#autotoc_md1489">Layer-2 Hardware Switching Latency for CPSW</a></li>
+<li class="level3"><a href="#autotoc_md1490">Test Setup</a></li>
+<li class="level3"><a href="#autotoc_md1491">CPSW Latency for RGMII</a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li class="level1"><a href="#autotoc_md1441">gPTP Performance</a></li>
-<li class="level1"><a href="#autotoc_md1442">TCP/IP Performance</a><ul><li class="level2"><a href="#autotoc_md1443">Configuration Details</a><ul><li class="level3"><a href="#autotoc_md1444">TCP Throughput</a></li>
-<li class="level3"><a href="#autotoc_md1445">UDP Throughput</a></li>
+<li class="level1"><a href="#autotoc_md1492">gPTP Performance</a></li>
+<li class="level1"><a href="#autotoc_md1493">TCP/IP Performance</a><ul><li class="level2"><a href="#autotoc_md1494">Configuration Details</a><ul><li class="level3"><a href="#autotoc_md1495">TCP Throughput</a></li>
+<li class="level3"><a href="#autotoc_md1496">UDP Throughput</a></li>
 </ul>
 </li>
 </ul>
 </li>
 <li class="level1"><a href="#networking_xip_performance">XIP Performance</a></li>
-<li class="level1"><a href="#autotoc_md1446">See Also</a></li>
+<li class="level1"><a href="#autotoc_md1497">See Also</a></li>
 </ul>
 </div>
 <div class="textblock"><p><a class="anchor" id="md_components_networking_enet_lld_enet_cpsw_performance_am261x"></a> </p>
-<h1><a class="anchor" id="autotoc_md1431"></a>
+<h1><a class="anchor" id="autotoc_md1482"></a>
 Introduction</h1>
 <p>This section provides the performance numbers and memory footprint of Ethernet drivers using CPSW peripheral in MCU+ SDK</p>
-<h1><a class="anchor" id="autotoc_md1432"></a>
+<h1><a class="anchor" id="autotoc_md1483"></a>
 Setup Details</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -134,12 +134,12 @@ Setup Details</h1>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">Cache status  </td><td class="markdownTableBodyNone">Enabled   </td></tr>
 </table>
-<h1><a class="anchor" id="autotoc_md1433"></a>
+<h1><a class="anchor" id="autotoc_md1484"></a>
 Library Memory Footprint - Cpsw, Lwip, Gptp</h1>
 <p>The table below capture:</p><ul>
 <li><b>Library Sizes - Per usecase</b>, by contrast, comes from the linker's <code>.map</code> file for a fully linked application image - which reflects actual library content used by application/usecase. Enabling LTO would shrink the <code>code</code>/<code>.text</code> figures in the Example Sizes table further by removing unused/inlined functions across translation units at link time.</li>
 </ul>
-<h2><a class="anchor" id="autotoc_md1434"></a>
+<h2><a class="anchor" id="autotoc_md1485"></a>
 Library Sizes - Per usecase (Without LTO)</h2>
 <p>Each row is a complete, linked application image, so unused library code has already been stripped by the compiler</p>
 <ul>
@@ -163,13 +163,13 @@ Library Sizes - Per usecase (Without LTO)</h2>
 <td>Basic TSN (talker/listener)</td><td class="num">80.51</td><td class="num">16.08</td><td class="num">4.91 </td><td class="na">&mdash;</td><td class="na">&mdash;</td><td class="na">&mdash; </td><td class="num">158.34</td><td class="num">39.33</td><td class="num">154.25 </td><td class="na">47.3</td><td class="na">5.83</td><td class="na">7.9 </td><td class="na">&mdash;</td><td class="na">&mdash;</td><td class="na">12 </td><td class="na">526.45 </td></tr>
 </table>
 <p><b>Analysis:</b> Adding <code>lwip</code> to a bare Layer2 example costs roughly +155 to +160 KB. The Gptp use case is the largest at ~526 KB total. </p>
-<h1><a class="anchor" id="autotoc_md1435"></a>
+<h1><a class="anchor" id="autotoc_md1486"></a>
 Layer 2 Performance</h1>
 <p> <style>div.image img[src="CPSW_latency_measurement_diagram.bmp"]{width:30%}</style> </p><div class="image">
 <img src="CPSW_latency_measurement_diagram.bmp" alt=""/>
 <div class="caption">
 Latency defination</div></div>
-<h2><a class="anchor" id="autotoc_md1436"></a>
+<h2><a class="anchor" id="autotoc_md1487"></a>
 Configuration Details</h2>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -202,7 +202,7 @@ Configuration Details</h2>
 </table>
 <p><br  />
  </p>
-<h2><a class="anchor" id="autotoc_md1437"></a>
+<h2><a class="anchor" id="autotoc_md1488"></a>
 Layer 2 Latency</h2>
 <p>RX/TX Latency here is one-way, wire-to-application (or application-to-wire) latency, split into where it's spent: <b>CPU&lt;-&gt;CPSW</b> is time inside the SoC (CPSW switch + CPDMA + interrupt/ISR handling up to/from the application buffer), and <b>PHY</b> is the fixed latency contributed by the DP83869HM PHY itself (from its datasheet, not measured on this setup). <b>Total Latency</b> is the sum of Phy delay and time taken by packet to/from CPU DMA Trigger to Mac. </p><table class="doxtable">
 <tr>
@@ -215,7 +215,7 @@ Layer 2 Latency</h2>
 <tr>
 <td>TX Latency </td><td>13225 </td><td>384 </td><td>13609  </td></tr>
 </table>
-<h3><a class="anchor" id="autotoc_md1438"></a>
+<h3><a class="anchor" id="autotoc_md1489"></a>
 Layer-2 Hardware Switching Latency for CPSW</h3>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -238,13 +238,13 @@ Layer-2 Hardware Switching Latency for CPSW</h3>
 </table>
 <p><br  />
  </p>
-<h3><a class="anchor" id="autotoc_md1439"></a>
+<h3><a class="anchor" id="autotoc_md1490"></a>
 Test Setup</h3>
 <p> <style>div.image img[src="CPSW_Latency_measurement.png"]{width:15==20%}</style> </p><div class="image">
 <img src="CPSW_Latency_measurement.png" alt=""/>
 <div class="caption">
 Connections for Latency Measurement</div></div>
-<h3><a class="anchor" id="autotoc_md1440"></a>
+<h3><a class="anchor" id="autotoc_md1491"></a>
 CPSW Latency for RGMII</h3>
 <table class="doxtable">
 <tr>
@@ -260,7 +260,7 @@ CPSW Latency for RGMII</h3>
 <tr>
 <td><b>1518 Bytes</b> </td><td>13.2</td><td>2.0 </td><td>124.0</td><td>13.8 </td><td>1237.0</td><td>135.6  </td></tr>
 </table>
-<h1><a class="anchor" id="autotoc_md1441"></a>
+<h1><a class="anchor" id="autotoc_md1492"></a>
 gPTP Performance</h1>
 <p>This table measures how quickly and how precisely a slave synchronizes to a gPTP grandmaster over a single hop - see the TSN demo's daisy-chain KPI data (<a class="el" href="EXAMPLES_ENET_CPSW_TSN_DEMO_TALKER.html">Enet CPSW TSN Integrated Demo - Talker</a>) for multi-hop accuracy under load. </p><table class="markdownTable">
 <tr class="markdownTableHead">
@@ -270,9 +270,9 @@ gPTP Performance</h1>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">Sync accuracy  </td><td class="markdownTableBodyNone">&lt; 100 ns  </td><td class="markdownTableBodyNone">Tested with Intel I210, I229, and I350 NICs and TI EVM-to-EVM setups.   </td></tr>
 </table>
-<h1><a class="anchor" id="autotoc_md1442"></a>
+<h1><a class="anchor" id="autotoc_md1493"></a>
 TCP/IP Performance</h1>
-<h2><a class="anchor" id="autotoc_md1443"></a>
+<h2><a class="anchor" id="autotoc_md1494"></a>
 Configuration Details</h2>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -309,7 +309,7 @@ Configuration Details</h2>
 </table>
 <p><br  />
  </p>
-<h3><a class="anchor" id="autotoc_md1444"></a>
+<h3><a class="anchor" id="autotoc_md1495"></a>
 TCP Throughput</h3>
 <p>Maximum sustained TCP throughput as measured by iperf, and the R5F CPU load required to sustain it. <b>TCP RX</b>/**TX** are single-direction tests; <b>TCP Bidirectional</b> runs both directions simultaneously, so its Bandwidth column reports the RX and TX rates achieved concurrently. </p><table class="doxtable">
 <tr>
@@ -333,7 +333,7 @@ TCP Throughput</h3>
  $<code>iperf -c &lt;evm_ip&gt; -d</code><br  />
  </li>
 </ul>
-<h3><a class="anchor" id="autotoc_md1445"></a>
+<h3><a class="anchor" id="autotoc_md1496"></a>
 UDP Throughput</h3>
 <p>Unlike the TCP table above, the <b>Bandwidth</b> column in the <b>UDP RX</b> rows is the <em>offered</em> load requested on the host PC (via iperf's <code>-b &lt;bw&gt;</code>, see the commands below) - not necessarily what the EVM actually received. Each of the 3 UDP RX rows is one offered-load step (4/5/10 Mbps for 64B datagrams, scaling up for larger datagrams); <b>Packet Loss (%)</b> at that row shows how much of that offered load the EVM failed to receive. <b>UDP RX (Max)</b> and <b>UDP TX (Max)</b> are the highest offered load (RX) or transmit rate (TX) the EVM could sustain at that datagram size while keeping packet loss low. </p><table class="doxtable">
 <tr>
@@ -402,7 +402,7 @@ XIP Performance</h1>
 <tr>
 <td>UDP Rx </td><td>116Mbps ~1% pkt drop 86% CPU load </td><td>45Mbps ~1% pkt drop 98% CPU load </td><td>64Mbps ~1% pkt drop 99% CPU load </td><td>92Mbps ~1% pkt drop 97% CPU load </td><td>108Mbps ~1% pkt drop 89% CPU load </td><td>110Mbps ~1% pkt drop 86% CPU load </td><td>115Mbps ~1% pkt drop 89% CPU load  </td></tr>
 </table>
-<h1><a class="anchor" id="autotoc_md1446"></a>
+<h1><a class="anchor" id="autotoc_md1497"></a>
 See Also</h1>
 <p><a class="el" href="NETWORKING.html">Ethernet And Networking</a> <a class="el" href="EXAMPLES_ENET_LWIP_CPSW.html">Enet Lwip CPSW Example</a> </p>
 </div></div><!-- contents -->

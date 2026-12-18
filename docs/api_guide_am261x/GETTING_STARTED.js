@@ -97,52 +97,52 @@ var GETTING_STARTED =
       [ "Running an application", "BUILD_LOAD_RUN_EXAMPLE.html#autotoc_md52", null ]
     ] ],
     [ "Building an Application", "BUILDING_APPLICATION.html", [
-      [ "Tools", "BUILDING_APPLICATION.html#autotoc_md694", null ],
-      [ "Creation of application binary", "BUILDING_APPLICATION.html#autotoc_md695", [
-        [ "Generating .out binary", "BUILDING_APPLICATION.html#autotoc_md696", null ],
-        [ "Generating .mcelf binary", "BUILDING_APPLICATION.html#autotoc_md697", null ],
-        [ "Generating HEX binary", "BUILDING_APPLICATION.html#autotoc_md698", [
-          [ "Installing SRecord on Windows", "BUILDING_APPLICATION.html#autotoc_md699", null ],
-          [ "Installing SRecord on Linux", "BUILDING_APPLICATION.html#autotoc_md700", null ],
-          [ "Converting .mcelf to Intel hex:", "BUILDING_APPLICATION.html#autotoc_md701", null ]
+      [ "Tools", "BUILDING_APPLICATION.html#autotoc_md745", null ],
+      [ "Creation of application binary", "BUILDING_APPLICATION.html#autotoc_md746", [
+        [ "Generating .out binary", "BUILDING_APPLICATION.html#autotoc_md747", null ],
+        [ "Generating .mcelf binary", "BUILDING_APPLICATION.html#autotoc_md748", null ],
+        [ "Generating HEX binary", "BUILDING_APPLICATION.html#autotoc_md749", [
+          [ "Installing SRecord on Windows", "BUILDING_APPLICATION.html#autotoc_md750", null ],
+          [ "Installing SRecord on Linux", "BUILDING_APPLICATION.html#autotoc_md751", null ],
+          [ "Converting .mcelf to Intel hex:", "BUILDING_APPLICATION.html#autotoc_md752", null ]
         ] ],
-        [ "Signing the binary", "BUILDING_APPLICATION.html#autotoc_md702", [
+        [ "Signing the binary", "BUILDING_APPLICATION.html#autotoc_md753", [
           [ "SBL Signing", "BUILDING_APPLICATION.html#SBL_SIGNING", null ],
-          [ "Application signing", "BUILDING_APPLICATION.html#autotoc_md703", null ]
+          [ "Application signing", "BUILDING_APPLICATION.html#autotoc_md754", null ]
         ] ]
       ] ],
-      [ "Building a Hello world example", "BUILDING_APPLICATION.html#autotoc_md704", null ],
-      [ "Next step - Loading the application", "BUILDING_APPLICATION.html#autotoc_md705", null ]
+      [ "Building a Hello world example", "BUILDING_APPLICATION.html#autotoc_md755", null ],
+      [ "Next step - Loading the application", "BUILDING_APPLICATION.html#autotoc_md756", null ]
     ] ],
     [ "Loading an Application", "LOADING_APPLICATION.html", [
-      [ "Tools", "LOADING_APPLICATION.html#autotoc_md706", null ],
-      [ "Loading via CCS", "LOADING_APPLICATION.html#autotoc_md707", [
-        [ "Loading an executable in CCS", "LOADING_APPLICATION.html#autotoc_md708", null ],
-        [ "Build and load using 1 click", "LOADING_APPLICATION.html#autotoc_md709", null ],
-        [ "Loading applicaction via SBL JTAG UNIFLASH", "LOADING_APPLICATION.html#autotoc_md710", null ]
+      [ "Tools", "LOADING_APPLICATION.html#autotoc_md757", null ],
+      [ "Loading via CCS", "LOADING_APPLICATION.html#autotoc_md758", [
+        [ "Loading an executable in CCS", "LOADING_APPLICATION.html#autotoc_md759", null ],
+        [ "Build and load using 1 click", "LOADING_APPLICATION.html#autotoc_md760", null ],
+        [ "Loading applicaction via SBL JTAG UNIFLASH", "LOADING_APPLICATION.html#autotoc_md761", null ]
       ] ],
-      [ "Loading via IAR Embedded Workbench", "LOADING_APPLICATION.html#autotoc_md711", null ],
-      [ "Loading via TI Uniflash tool", "LOADING_APPLICATION.html#autotoc_md712", null ],
-      [ "Script based loaders/flashwriters", "LOADING_APPLICATION.html#autotoc_md713", [
-        [ "UART_BOOTLOADER", "LOADING_APPLICATION.html#autotoc_md714", null ],
-        [ "UART_UNIFLASH Flashwriter", "LOADING_APPLICATION.html#autotoc_md715", null ],
-        [ "CAN_BOOTLOADER", "LOADING_APPLICATION.html#autotoc_md716", null ],
-        [ "CAN_UNIFLASH Flashwriter", "LOADING_APPLICATION.html#autotoc_md717", null ]
+      [ "Loading via IAR Embedded Workbench", "LOADING_APPLICATION.html#autotoc_md762", null ],
+      [ "Loading via TI Uniflash tool", "LOADING_APPLICATION.html#autotoc_md763", null ],
+      [ "Script based loaders/flashwriters", "LOADING_APPLICATION.html#autotoc_md764", [
+        [ "UART_BOOTLOADER", "LOADING_APPLICATION.html#autotoc_md765", null ],
+        [ "UART_UNIFLASH Flashwriter", "LOADING_APPLICATION.html#autotoc_md766", null ],
+        [ "CAN_BOOTLOADER", "LOADING_APPLICATION.html#autotoc_md767", null ],
+        [ "CAN_UNIFLASH Flashwriter", "LOADING_APPLICATION.html#autotoc_md768", null ]
       ] ],
-      [ "Flashing a hello world application", "LOADING_APPLICATION.html#autotoc_md718", null ],
-      [ "Next step - Running the application", "LOADING_APPLICATION.html#autotoc_md719", null ]
+      [ "Flashing a hello world application", "LOADING_APPLICATION.html#autotoc_md769", null ],
+      [ "Next step - Running the application", "LOADING_APPLICATION.html#autotoc_md770", null ]
     ] ],
     [ "Running an Application", "RUNNING_APPLICATION.html", [
-      [ "SBLs in SDK", "RUNNING_APPLICATION.html#autotoc_md720", [
-        [ "SBL NULL", "RUNNING_APPLICATION.html#autotoc_md721", null ],
-        [ "SBL OSPI", "RUNNING_APPLICATION.html#autotoc_md722", null ],
-        [ "SBL UART", "RUNNING_APPLICATION.html#autotoc_md723", null ],
-        [ "SBL CAN", "RUNNING_APPLICATION.html#autotoc_md724", null ],
-        [ "SBL SD", "RUNNING_APPLICATION.html#autotoc_md725", null ]
+      [ "SBLs in SDK", "RUNNING_APPLICATION.html#autotoc_md771", [
+        [ "SBL NULL", "RUNNING_APPLICATION.html#autotoc_md772", null ],
+        [ "SBL OSPI", "RUNNING_APPLICATION.html#autotoc_md773", null ],
+        [ "SBL UART", "RUNNING_APPLICATION.html#autotoc_md774", null ],
+        [ "SBL CAN", "RUNNING_APPLICATION.html#autotoc_md775", null ],
+        [ "SBL SD", "RUNNING_APPLICATION.html#autotoc_md776", null ]
       ] ],
-      [ "SBL Based bootflow on HSFS device", "RUNNING_APPLICATION.html#autotoc_md726", null ],
-      [ "SBL Based bootflow on HSSE device", "RUNNING_APPLICATION.html#autotoc_md727", null ],
-      [ "Debugging support", "RUNNING_APPLICATION.html#autotoc_md728", null ]
+      [ "SBL Based bootflow on HSFS device", "RUNNING_APPLICATION.html#autotoc_md777", null ],
+      [ "SBL Based bootflow on HSSE device", "RUNNING_APPLICATION.html#autotoc_md778", null ],
+      [ "Debugging support", "RUNNING_APPLICATION.html#autotoc_md779", null ]
     ] ],
     [ "Additional Details", "ADDITIONAL_DETAILS_PAGE.html", "ADDITIONAL_DETAILS_PAGE" ],
     [ "Getting Started With Smart Placement", "SMART_PLACEMENT_GETTING_STARTED.html", [

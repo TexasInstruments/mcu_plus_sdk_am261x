@@ -92,14 +92,14 @@ $(document).ready(function(){initNavTree('ISSI_PSRAM_GUIDE.html',''); initResiza
 </div><!--header-->
 <div class="contents">
 <div class="toc"><h3>Table of Contents</h3>
-<ul><li class="level1"><a href="#autotoc_md755">Overview</a></li>
-<li class="level1"><a href="#autotoc_md757">Selecting the ISSI PSRAM in SysConfig</a></li>
-<li class="level1"><a href="#autotoc_md759">Resetting the PSRAM using a GPIO</a></li>
-<li class="level1"><a href="#autotoc_md761">Address translation</a></li>
+<ul><li class="level1"><a href="#autotoc_md806">Overview</a></li>
+<li class="level1"><a href="#autotoc_md808">Selecting the ISSI PSRAM in SysConfig</a></li>
+<li class="level1"><a href="#autotoc_md810">Resetting the PSRAM using a GPIO</a></li>
+<li class="level1"><a href="#autotoc_md812">Address translation</a></li>
 </ul>
 </div>
 <div class="textblock"><p><a class="anchor" id="md_developer_guides_issi_psram"></a></p>
-<h1><a class="anchor" id="autotoc_md755"></a>
+<h1><a class="anchor" id="autotoc_md806"></a>
 Overview</h1>
 <p>In addition to the APS12808L-OBMx (16MB) PSRAM, the MCU+ SDK supports the ISSI <b>IS67WVO8M8EDALL (8MB)</b> PSRAM on AM261x. ISSI PSRAM differs from APS PSRAM in two ways:</p>
 <ul>
@@ -108,7 +108,7 @@ Overview</h1>
 </ul>
 <p>Both are handled in SysConfig and the SDK, as described below.</p>
 <hr  />
-<h1><a class="anchor" id="autotoc_md757"></a>
+<h1><a class="anchor" id="autotoc_md808"></a>
 Selecting the ISSI PSRAM in SysConfig</h1>
 <ol type="1">
 <li>Add the <b>RAM</b> module (under <b>TI BOARD DRIVERS</b>) and set <b>RAM Topology</b> to <code>Serial RAM</code>.</li>
@@ -120,7 +120,7 @@ Selecting the ISSI PSRAM in SysConfig</h1>
 Selecting the ISSI PSRAM device</div></div>
 <p>Selecting the device fills in the device name, size, page size, command set, dummy cycles, mode register configuration and the ISSI attributes (including <b>Manufacturer ID</b>) automatically.</p>
 <hr  />
-<h1><a class="anchor" id="autotoc_md759"></a>
+<h1><a class="anchor" id="autotoc_md810"></a>
 Resetting the PSRAM using a GPIO</h1>
 <p>Unlike the APS PSRAM, the ISSI PSRAM does not support a reset command. Instead, its RESET# pin is driven low and then high again. On the AM261x LP, <b>GPIO66</b> is connected to the PSRAM RESET# pin.</p>
 <p>To let the PSRAM driver control this pin, tick <b>Configure GPIO pin as Reset pin for PSRAM</b> in <b>Serial RAM Configuration</b>. The box is ticked automatically when <code>IS67WVO8M8EDALL (8MB)</code> is selected, and unticked for the APS PSRAM.</p>
@@ -135,7 +135,7 @@ Configure GPIO pin as Reset pin for PSRAM</div></div>
 GPIO instance added for the PSRAM reset</div></div>
 <p>The other options keep their default values and can be changed if your board wires RESET# to a different GPIO. The PSRAM driver uses this GPIO to reset the device when it is opened and closed.</p>
 <hr  />
-<h1><a class="anchor" id="autotoc_md761"></a>
+<h1><a class="anchor" id="autotoc_md812"></a>
 Address translation</h1>
 <p>An ISSI PSRAM requires address translation. The AM261x OSPI1 controller supports it, and the SDK enables it in the PSRAM driver when an ISSI PSRAM is selected. The ISSI command and address bit assignment is shown below:</p>
 <p> <style>div.image img[src="issi_psram_addr_translation_table.png"]{width:70%}</style> </p><div class="image">

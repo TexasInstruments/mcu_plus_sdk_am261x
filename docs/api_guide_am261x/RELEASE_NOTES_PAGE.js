@@ -1,5 +1,63 @@
 var RELEASE_NOTES_PAGE =
 [
+    [ "Release Notes 27.00.00.STS", "RELEASE_NOTES_27_00_00_PAGE.html", [
+      [ "New in this Release", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md312", null ],
+      [ "Modules Not tested/supported in this release", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md313", [
+        [ "Device and Validation Information", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md314", null ],
+        [ "Dependent Tools and Compiler Information", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md315", null ],
+        [ "Key Features", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md316", [
+          [ "Experimental Features", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md317", null ],
+          [ "OS Kernel", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md318", null ],
+          [ "Driver Porting Layer (DPL)", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md319", null ],
+          [ "Secondary Bootloader (SBL)", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md320", null ],
+          [ "SOC Device Drivers", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md321", null ],
+          [ "Trigonometric Operations", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md322", null ],
+          [ "Board Device Drivers", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md323", null ],
+          [ "Networking", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md324", null ],
+          [ "Safety Diagnostic Library", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md325", null ]
+        ] ],
+        [ "Fixed Issues", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md326", null ],
+        [ "Known Issues", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md327", null ],
+        [ "Errata", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md328", null ],
+        [ "Limitations", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md329", null ],
+        [ "Release Types", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md330", [
+          [ "How to Identify Release Type", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md331", null ],
+          [ "EA (Early Adopter)", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md332", null ],
+          [ "STS (Short Term Support)", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md333", null ],
+          [ "LTS (Long Term Support)", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md334", null ],
+          [ "Release Type Comparison", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md335", null ]
+        ] ],
+        [ "CI/CD Strategy", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md336", null ],
+        [ "Software Bill of Materials", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md337", null ],
+        [ "Upgrade and Compatibility Information", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md338", [
+          [ "LP / SOM Rev E2 to Rev A revision Changes", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md339", null ],
+          [ "Migration to 400 MHz in ZFG package", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md340", null ],
+          [ "400MHz support for ZEJ/ZNC packages", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md341", [
+            [ "Networking (Enet CPSW) - SysConfig Module Functions for 1.28.0 Migration", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md342", null ],
+            [ "Networking (Enet CPSW) - Example SysConfig Updates for 1.28.0 Migration", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md343", null ],
+            [ "Networking (Enet CPSW) - TSN Demo Talker Out of Box Example Update for 1.28.0 Migration", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md344", null ]
+          ] ],
+          [ "Compiling examples in MacOS machines", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md345", null ],
+          [ "RPRC Image format is Deprecated and Corresponding SBL's are also removed from SDK", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md346", null ],
+          [ "Flash Reset moved to SysCfg", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md347", null ],
+          [ "Module clock configuration through Clock Tree", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md348", null ],
+          [ "Migrating back from CCS Theia to CCS Eclipse", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md349", [
+            [ "Importing and Building in Eclipse", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md350", null ],
+            [ "CCS SBL Loading", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md351", null ]
+          ] ],
+          [ "Migrating examples to 11.00.00 from older versions", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md352", [
+            [ "Makefile Changes", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md353", null ]
+          ] ],
+          [ "SDL PBIST Self test", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md356", null ],
+          [ "SDL STC Configuration", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md357", null ],
+          [ "SDL Handler API name update", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md358", null ],
+          [ "SDL MMR Control", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md359", null ],
+          [ "Compiler Options", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md360", null ],
+          [ "SOC Device Drivers", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md361", null ],
+          [ "Networking", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md362", null ]
+        ] ]
+      ] ]
+    ] ],
     [ "Release Notes 26.01.00.LTS", "RELEASE_NOTES_26_01_00_PAGE.html", [
       [ "New in this Release", "RELEASE_NOTES_26_01_00_PAGE.html#autotoc_md261", null ],
       [ "Modules Not tested/supported in this release", "RELEASE_NOTES_26_01_00_PAGE.html#autotoc_md262", [

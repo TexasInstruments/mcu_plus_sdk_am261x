@@ -1,40 +1,40 @@
 var DRIVERS_UART_PAGE =
 [
     [ "UART High Level Driver", "DRIVERS_UART_HLD_PAGE.html", [
-      [ "Features Supported", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1212", null ],
-      [ "Features NOT Supported", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1213", null ],
-      [ "Usage Overview", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1214", [
-        [ "API Sequence", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1215", null ],
-        [ "Initializing the UART Driver", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1216", null ],
-        [ "Opening the UART Driver", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1217", null ],
-        [ "UART Write Mode", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1218", null ],
-        [ "UART Read Mode", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1219", null ]
+      [ "Features Supported", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1263", null ],
+      [ "Features NOT Supported", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1264", null ],
+      [ "Usage Overview", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1265", [
+        [ "API Sequence", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1266", null ],
+        [ "Initializing the UART Driver", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1267", null ],
+        [ "Opening the UART Driver", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1268", null ],
+        [ "UART Write Mode", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1269", null ],
+        [ "UART Read Mode", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1270", null ]
       ] ],
-      [ "DMA Transfer Size Limitation (12-bit Counter)", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1220", [
-        [ "12-bit Counter Limitation", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1221", null ],
-        [ "Maximum Transfer Size", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1222", null ],
-        [ "Workaround for Large Transfers (> 4,095 bytes)", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1223", null ]
+      [ "DMA Transfer Size Limitation (12-bit Counter)", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1271", [
+        [ "12-bit Counter Limitation", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1272", null ],
+        [ "Maximum Transfer Size", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1273", null ],
+        [ "Workaround for Large Transfers (> 4,095 bytes)", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1274", null ]
       ] ],
-      [ "Important Usage Guidelines", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1224", null ],
-      [ "Example Usage", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1225", null ],
-      [ "API", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1226", null ]
+      [ "Important Usage Guidelines", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1275", null ],
+      [ "Example Usage", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1276", null ],
+      [ "API", "DRIVERS_UART_HLD_PAGE.html#autotoc_md1277", null ]
     ] ],
     [ "UART Low Level Driver", "DRIVERS_UART_LLD_PAGE.html", [
-      [ "Features Supported", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1227", null ],
-      [ "Features NOT Supported", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1228", null ],
-      [ "Usage Overview", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1229", [
-        [ "API Sequence", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1230", null ],
-        [ "Initializing the UART Driver", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1231", null ],
-        [ "UART Write Mode", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1232", null ],
-        [ "UART Read Mode", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1233", null ]
+      [ "Features Supported", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1278", null ],
+      [ "Features NOT Supported", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1279", null ],
+      [ "Usage Overview", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1280", [
+        [ "API Sequence", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1281", null ],
+        [ "Initializing the UART Driver", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1282", null ],
+        [ "UART Write Mode", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1283", null ],
+        [ "UART Read Mode", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1284", null ]
       ] ],
-      [ "DMA Transfer Size Limitation (12-bit Counter)", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1234", [
-        [ "12-bit Counter Limitation", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1235", null ],
-        [ "Maximum Transfer Size", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1236", null ],
-        [ "Validation in Driver", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1237", null ]
+      [ "DMA Transfer Size Limitation (12-bit Counter)", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1285", [
+        [ "12-bit Counter Limitation", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1286", null ],
+        [ "Maximum Transfer Size", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1287", null ],
+        [ "Validation in Driver", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1288", null ]
       ] ],
-      [ "Important Usage Guidelines", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1238", null ],
-      [ "Example Usage", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1239", null ],
-      [ "API", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1240", null ]
+      [ "Important Usage Guidelines", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1289", null ],
+      [ "Example Usage", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1290", null ],
+      [ "API", "DRIVERS_UART_LLD_PAGE.html#autotoc_md1291", null ]
     ] ]
 ];

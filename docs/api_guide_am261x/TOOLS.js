@@ -1,9 +1,9 @@
 var TOOLS =
 [
-    [ "Introduction", "TOOLS.html#autotoc_md1332", null ],
+    [ "Introduction", "TOOLS.html#autotoc_md1383", null ],
     [ "Booting Tools", "TOOLS_BOOT.html", [
-      [ "Introduction", "TOOLS_BOOT.html#autotoc_md1357", null ],
-      [ "Important files and folders", "TOOLS_BOOT.html#autotoc_md1358", null ],
+      [ "Introduction", "TOOLS_BOOT.html#autotoc_md1408", null ],
+      [ "Important files and folders", "TOOLS_BOOT.html#autotoc_md1409", null ],
       [ "MCELF Image Gen", "TOOLS_BOOT.html#MCELF_GEN_TOOL", null ],
       [ "UART Bootloader Python Script", "TOOLS_BOOT.html#UART_BOOTLOADER_PYTHON_SCRIPT", null ],
       [ "USB Bootloader Python Script", "TOOLS_BOOT.html#USB_BOOTLOADER", null ],
@@ -12,157 +12,157 @@ var TOOLS =
     ] ],
     [ "Security Related Tools", "TOOLS_SECURITY.html", [
       [ "Signing Scripts", "TOOLS_SECURITY.html#TOOLS_BOOT_SIGNING", [
-        [ "Signing SBL", "TOOLS_SECURITY.html#autotoc_md1359", [
-          [ "Access Protection Scheme", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1266", null ],
-          [ "AES", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1267", [
-            [ "AES-ECB", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1268", null ],
-            [ "AES-CBC", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1269", null ],
-            [ "AES-CTR", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1270", null ],
-            [ "AES-CFB", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1271", null ],
-            [ "AES-CMAC", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1272", null ],
-            [ "AES-GCM", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1273", null ],
-            [ "AES-XTS", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1274", null ]
+        [ "Signing SBL", "TOOLS_SECURITY.html#autotoc_md1410", [
+          [ "Access Protection Scheme", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1317", null ],
+          [ "AES", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1318", [
+            [ "AES-ECB", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1319", null ],
+            [ "AES-CBC", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1320", null ],
+            [ "AES-CTR", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1321", null ],
+            [ "AES-CFB", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1322", null ],
+            [ "AES-CMAC", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1323", null ],
+            [ "AES-GCM", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1324", null ],
+            [ "AES-XTS", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1325", null ]
           ] ],
-          [ "API Sequence for ECB, CBC, CTR, CMAC Algorithms (Single Shot Mechanism)", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1275", null ],
-          [ "API Sequence for ECB, CBC, CTR, CMAC Algorithms (Multi Shot Mechanism)", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1276", null ],
-          [ "API Sequence for GCM Algorithm (Single Shot Mechanism)", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1277", null ],
-          [ "API Sequence for GCM Algorithm (Multi Shot Mechanism)", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1278", null ],
-          [ "API Sequence for XTS Algorithm (Single Shot Mechanism)", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1279", null ],
-          [ "API Sequence for XTS Algorithm (Multi Shot Mechanism)", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1280", null ],
-          [ "Boot Information OID (1.3.6.1.4.1.294.1.1)", "TOOLS_SECURITY.html#autotoc_md1360", [
-            [ "Elements of the extension:", "TOOLS_SECURITY.html#autotoc_md1361", null ]
+          [ "API Sequence for ECB, CBC, CTR, CMAC Algorithms (Single Shot Mechanism)", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1326", null ],
+          [ "API Sequence for ECB, CBC, CTR, CMAC Algorithms (Multi Shot Mechanism)", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1327", null ],
+          [ "API Sequence for GCM Algorithm (Single Shot Mechanism)", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1328", null ],
+          [ "API Sequence for GCM Algorithm (Multi Shot Mechanism)", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1329", null ],
+          [ "API Sequence for XTS Algorithm (Single Shot Mechanism)", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1330", null ],
+          [ "API Sequence for XTS Algorithm (Multi Shot Mechanism)", "DRIVERS_DTHE_AES_PAGE.html#autotoc_md1331", null ],
+          [ "Boot Information OID (1.3.6.1.4.1.294.1.1)", "TOOLS_SECURITY.html#autotoc_md1411", [
+            [ "Elements of the extension:", "TOOLS_SECURITY.html#autotoc_md1412", null ]
           ] ],
-          [ "Image Integrity OID (1.3.6.1.4.1.294.1.2)", "TOOLS_SECURITY.html#autotoc_md1362", [
-            [ "Elements of the extension:", "TOOLS_SECURITY.html#autotoc_md1363", null ]
+          [ "Image Integrity OID (1.3.6.1.4.1.294.1.2)", "TOOLS_SECURITY.html#autotoc_md1413", [
+            [ "Elements of the extension:", "TOOLS_SECURITY.html#autotoc_md1414", null ]
           ] ],
-          [ "Software Revision OID (1.3.6.1.4.1.294.1.3)", "TOOLS_SECURITY.html#autotoc_md1364", [
-            [ "Elements of the extension:", "TOOLS_SECURITY.html#autotoc_md1365", null ]
+          [ "Software Revision OID (1.3.6.1.4.1.294.1.3)", "TOOLS_SECURITY.html#autotoc_md1415", [
+            [ "Elements of the extension:", "TOOLS_SECURITY.html#autotoc_md1416", null ]
           ] ],
-          [ "Image Encryption OID (1.3.6.1.4.1.294.1.4)", "TOOLS_SECURITY.html#autotoc_md1366", [
-            [ "Elements of the extension:", "TOOLS_SECURITY.html#autotoc_md1367", null ]
+          [ "Image Encryption OID (1.3.6.1.4.1.294.1.4)", "TOOLS_SECURITY.html#autotoc_md1417", [
+            [ "Elements of the extension:", "TOOLS_SECURITY.html#autotoc_md1418", null ]
           ] ],
-          [ "Derivation OID (1.3.6.1.4.1.294.1.5)", "TOOLS_SECURITY.html#autotoc_md1368", [
-            [ "Elements of the extension:", "TOOLS_SECURITY.html#autotoc_md1369", null ]
+          [ "Derivation OID (1.3.6.1.4.1.294.1.5)", "TOOLS_SECURITY.html#autotoc_md1419", [
+            [ "Elements of the extension:", "TOOLS_SECURITY.html#autotoc_md1420", null ]
           ] ],
-          [ "Debug OID (1.3.6.1.4.1.294.1.8)", "TOOLS_SECURITY.html#autotoc_md1370", [
-            [ "Elements of the extension:", "TOOLS_SECURITY.html#autotoc_md1371", null ],
-            [ "Elements of the extension:", "TOOLS_SECURITY.html#autotoc_md1372", null ]
+          [ "Debug OID (1.3.6.1.4.1.294.1.8)", "TOOLS_SECURITY.html#autotoc_md1421", [
+            [ "Elements of the extension:", "TOOLS_SECURITY.html#autotoc_md1422", null ],
+            [ "Elements of the extension:", "TOOLS_SECURITY.html#autotoc_md1423", null ]
           ] ],
-          [ "Image Integrity OID (1.3.6.1.4.1.294.1.2)", "TOOLS_SECURITY.html#autotoc_md1373", [
-            [ "Elements of the extension:", "TOOLS_SECURITY.html#autotoc_md1374", null ]
+          [ "Image Integrity OID (1.3.6.1.4.1.294.1.2)", "TOOLS_SECURITY.html#autotoc_md1424", [
+            [ "Elements of the extension:", "TOOLS_SECURITY.html#autotoc_md1425", null ]
           ] ],
-          [ "Software Revision OID (1.3.6.1.4.1.294.1.3)", "TOOLS_SECURITY.html#autotoc_md1375", [
-            [ "Elements of the extension:", "TOOLS_SECURITY.html#autotoc_md1376", null ]
+          [ "Software Revision OID (1.3.6.1.4.1.294.1.3)", "TOOLS_SECURITY.html#autotoc_md1426", [
+            [ "Elements of the extension:", "TOOLS_SECURITY.html#autotoc_md1427", null ]
           ] ],
-          [ "Image Encryption OID (1.3.6.1.4.1.294.1.4)", "TOOLS_SECURITY.html#autotoc_md1377", [
-            [ "Elements of the extension:", "TOOLS_SECURITY.html#autotoc_md1378", null ]
+          [ "Image Encryption OID (1.3.6.1.4.1.294.1.4)", "TOOLS_SECURITY.html#autotoc_md1428", [
+            [ "Elements of the extension:", "TOOLS_SECURITY.html#autotoc_md1429", null ]
           ] ],
-          [ "Keyring Index OID (1.3.6.1.4.1.294.1.12)", "TOOLS_SECURITY.html#autotoc_md1379", [
-            [ "Elements of the extension:", "TOOLS_SECURITY.html#autotoc_md1380", null ]
+          [ "Keyring Index OID (1.3.6.1.4.1.294.1.12)", "TOOLS_SECURITY.html#autotoc_md1430", [
+            [ "Elements of the extension:", "TOOLS_SECURITY.html#autotoc_md1431", null ]
           ] ]
         ] ],
-        [ "Application Signing", "TOOLS_SECURITY.html#autotoc_md1381", [
-          [ "Boot Information OID (1.3.6.1.4.1.294.1.1)", "TOOLS_SECURITY.html#autotoc_md1382", null ]
+        [ "Application Signing", "TOOLS_SECURITY.html#autotoc_md1432", [
+          [ "Boot Information OID (1.3.6.1.4.1.294.1.1)", "TOOLS_SECURITY.html#autotoc_md1433", null ]
         ] ]
       ] ],
       [ "Keyring Cert Generation Python Script", "TOOLS_SECURITY.html#KEYRING_CERT_GEN_PYTHON_SCRIPT", null ],
-      [ "Boot time calculator tool", "TOOLS_SECURITY.html#autotoc_md1383", null ]
+      [ "Boot time calculator tool", "TOOLS_SECURITY.html#autotoc_md1434", null ]
     ] ],
     [ "CCS Tools", "TOOLS_CCS.html", [
-      [ "Introduction", "TOOLS_CCS.html#autotoc_md1384", null ],
-      [ "Application loader", "TOOLS_CCS.html#autotoc_md1385", [
-        [ "Usage", "TOOLS_CCS.html#autotoc_md1386", null ]
+      [ "Introduction", "TOOLS_CCS.html#autotoc_md1435", null ],
+      [ "Application loader", "TOOLS_CCS.html#autotoc_md1436", [
+        [ "Usage", "TOOLS_CCS.html#autotoc_md1437", null ]
       ] ]
     ] ],
     [ "Flashing Tools", "TOOLS_FLASH.html", [
-      [ "Introduction", "TOOLS_FLASH.html#autotoc_md1333", null ],
+      [ "Introduction", "TOOLS_FLASH.html#autotoc_md1384", null ],
       [ "TI Uniflash", "TOOLS_FLASH.html#TOOLS_TI_UNIFLASH_TOOL", [
-        [ "JTAG Session", "TOOLS_FLASH.html#autotoc_md1334", null ],
-        [ "Serial (UART) Session", "TOOLS_FLASH.html#autotoc_md1335", null ]
+        [ "JTAG Session", "TOOLS_FLASH.html#autotoc_md1385", null ],
+        [ "Serial (UART) Session", "TOOLS_FLASH.html#autotoc_md1386", null ]
       ] ],
       [ "UART Uniflash", "TOOLS_FLASH.html#TOOLS_FLASH_UART_UNIFLASH", [
-        [ "Tool requirements on host PC", "TOOLS_FLASH.html#autotoc_md1336", null ],
-        [ "Important files and folders", "TOOLS_FLASH.html#autotoc_md1337", null ],
+        [ "Tool requirements on host PC", "TOOLS_FLASH.html#autotoc_md1387", null ],
+        [ "Important files and folders", "TOOLS_FLASH.html#autotoc_md1388", null ],
         [ "Basic steps to flash files", "TOOLS_FLASH.html#BASIC_STEPS_TO_FLASH_FILES", [
-          [ "Getting ready to flash", "TOOLS_FLASH.html#autotoc_md1338", null ],
-          [ "Flash configuration file", "TOOLS_FLASH.html#autotoc_md1339", null ],
-          [ "Flashing the files", "TOOLS_FLASH.html#autotoc_md1340", null ],
-          [ "Flash tool options", "TOOLS_FLASH.html#autotoc_md1341", null ]
+          [ "Getting ready to flash", "TOOLS_FLASH.html#autotoc_md1389", null ],
+          [ "Flash configuration file", "TOOLS_FLASH.html#autotoc_md1390", null ],
+          [ "Flashing the files", "TOOLS_FLASH.html#autotoc_md1391", null ],
+          [ "Flash tool options", "TOOLS_FLASH.html#autotoc_md1392", null ]
         ] ],
         [ "Flash tool error messages and solutions", "TOOLS_FLASH.html#TOOLS_FLASH_ERROR_MESSAGES", null ],
-        [ "Detailed sequence of steps that happen when flashing files", "TOOLS_FLASH.html#autotoc_md1342", null ],
+        [ "Detailed sequence of steps that happen when flashing files", "TOOLS_FLASH.html#autotoc_md1393", null ],
         [ "GUI for UART Uniflash (Experimental)", "TOOLS_FLASH.html#TOOLS_UART_UNIFLASH_GUI", [
-          [ "Pre-Requisites for UART Uniflash GUI", "TOOLS_FLASH.html#autotoc_md1343", null ]
+          [ "Pre-Requisites for UART Uniflash GUI", "TOOLS_FLASH.html#autotoc_md1394", null ]
         ] ],
-        [ "Using the UART Uniflash GUI", "TOOLS_FLASH.html#autotoc_md1344", null ],
-        [ "Important Notes and Common Pitfalls in UART Uniflash GUI", "TOOLS_FLASH.html#autotoc_md1345", null ]
+        [ "Using the UART Uniflash GUI", "TOOLS_FLASH.html#autotoc_md1395", null ],
+        [ "Important Notes and Common Pitfalls in UART Uniflash GUI", "TOOLS_FLASH.html#autotoc_md1396", null ]
       ] ],
       [ "USB DFU Uniflash", "TOOLS_FLASH.html#TOOLS_FLASH_DFU_UNIFLASH", [
-        [ "USB DFU bootflow using dfu based flash-writer.", "TOOLS_FLASH.html#autotoc_md1346", null ],
-        [ "Tool requirements on host PC", "TOOLS_FLASH.html#autotoc_md1347", null ],
-        [ "Important files and folders", "TOOLS_FLASH.html#autotoc_md1348", null ],
+        [ "USB DFU bootflow using dfu based flash-writer.", "TOOLS_FLASH.html#autotoc_md1397", null ],
+        [ "Tool requirements on host PC", "TOOLS_FLASH.html#autotoc_md1398", null ],
+        [ "Important files and folders", "TOOLS_FLASH.html#autotoc_md1399", null ],
         [ "Basic steps to flash files", "TOOLS_FLASH.html#BASIC_STEPS_TO_FLASH_FILES_DFU", [
-          [ "Flashing the files", "TOOLS_FLASH.html#autotoc_md1349", null ],
-          [ "Flash tool options", "TOOLS_FLASH.html#autotoc_md1350", null ]
+          [ "Flashing the files", "TOOLS_FLASH.html#autotoc_md1400", null ],
+          [ "Flash tool options", "TOOLS_FLASH.html#autotoc_md1401", null ]
         ] ],
-        [ "Detailed sequence of steps that happen when flashing files using usb_dfu_uniflash tool", "TOOLS_FLASH.html#autotoc_md1351", null ]
+        [ "Detailed sequence of steps that happen when flashing files using usb_dfu_uniflash tool", "TOOLS_FLASH.html#autotoc_md1402", null ]
       ] ],
       [ "JTAG Uniflash", "TOOLS_FLASH.html#TOOLS_FLASH_JTAG_UNIFLASH", [
-        [ "Sequence of steps that happen when flashing via JTAG", "TOOLS_FLASH.html#autotoc_md1352", null ],
-        [ "Important files and folders", "TOOLS_FLASH.html#autotoc_md1353", null ],
-        [ "Basic steps to flash files", "TOOLS_FLASH.html#autotoc_md1354", null ]
+        [ "Sequence of steps that happen when flashing via JTAG", "TOOLS_FLASH.html#autotoc_md1403", null ],
+        [ "Important files and folders", "TOOLS_FLASH.html#autotoc_md1404", null ],
+        [ "Basic steps to flash files", "TOOLS_FLASH.html#autotoc_md1405", null ]
       ] ],
       [ "CAN Uniflash", "TOOLS_FLASH.html#TOOLS_FLASH_CAN_UNIFLASH", [
-        [ "Important files and folders", "TOOLS_FLASH.html#autotoc_md1355", null ],
-        [ "Basic steps to flash files", "TOOLS_FLASH.html#autotoc_md1356", null ]
+        [ "Important files and folders", "TOOLS_FLASH.html#autotoc_md1406", null ],
+        [ "Basic steps to flash files", "TOOLS_FLASH.html#autotoc_md1407", null ]
       ] ]
     ] ],
     [ "Smart Placement", "SMART_PLACEMENT.html", [
-      [ "What is Smart Placement?", "SMART_PLACEMENT.html#autotoc_md607", null ],
-      [ "Theory of Smart Placement.", "SMART_PLACEMENT.html#autotoc_md608", [
-        [ "How is identify critical code?", "SMART_PLACEMENT.html#autotoc_md609", null ],
-        [ "Why CPI of a function increases?", "SMART_PLACEMENT.html#autotoc_md610", null ],
-        [ "How smart placement helps in improving performance", "SMART_PLACEMENT.html#autotoc_md611", [
-          [ "Providing variety of tools/method to determine critical functions", "SMART_PLACEMENT.html#autotoc_md612", null ],
-          [ "Using TCM", "SMART_PLACEMENT.html#autotoc_md613", null ],
-          [ "Removing unnecessary trampolines", "SMART_PLACEMENT.html#autotoc_md614", null ]
+      [ "What is Smart Placement?", "SMART_PLACEMENT.html#autotoc_md658", null ],
+      [ "Theory of Smart Placement.", "SMART_PLACEMENT.html#autotoc_md659", [
+        [ "How is identify critical code?", "SMART_PLACEMENT.html#autotoc_md660", null ],
+        [ "Why CPI of a function increases?", "SMART_PLACEMENT.html#autotoc_md661", null ],
+        [ "How smart placement helps in improving performance", "SMART_PLACEMENT.html#autotoc_md662", [
+          [ "Providing variety of tools/method to determine critical functions", "SMART_PLACEMENT.html#autotoc_md663", null ],
+          [ "Using TCM", "SMART_PLACEMENT.html#autotoc_md664", null ],
+          [ "Removing unnecessary trampolines", "SMART_PLACEMENT.html#autotoc_md665", null ]
         ] ],
-        [ "Getting started with Smart Placement", "SMART_PLACEMENT.html#autotoc_md615", null ]
+        [ "Getting started with Smart Placement", "SMART_PLACEMENT.html#autotoc_md666", null ]
       ] ]
     ] ],
     [ "Software Instrument Smart Placement", "SW_INSTRUMENT_SMART_PLACEMENT.html", [
-      [ "Introduction", "SW_INSTRUMENT_SMART_PLACEMENT.html#autotoc_md623", null ],
-      [ "Short Coming of This Method", "SW_INSTRUMENT_SMART_PLACEMENT.html#autotoc_md624", null ],
-      [ "Tools and other requirements", "SW_INSTRUMENT_SMART_PLACEMENT.html#autotoc_md625", null ],
-      [ "Steps", "SW_INSTRUMENT_SMART_PLACEMENT.html#autotoc_md626", [
-        [ "1. Recompilation of Libraries", "SW_INSTRUMENT_SMART_PLACEMENT.html#autotoc_md627", null ],
-        [ "2. Recompilation of Application", "SW_INSTRUMENT_SMART_PLACEMENT.html#autotoc_md628", null ],
-        [ "3. Test Run / Profiling Data Generation", "SW_INSTRUMENT_SMART_PLACEMENT.html#autotoc_md629", null ],
-        [ "4. Profiling Data Extraction", "SW_INSTRUMENT_SMART_PLACEMENT.html#autotoc_md630", null ],
-        [ "5. Extracted Data Processing", "SW_INSTRUMENT_SMART_PLACEMENT.html#autotoc_md631", null ]
+      [ "Introduction", "SW_INSTRUMENT_SMART_PLACEMENT.html#autotoc_md674", null ],
+      [ "Short Coming of This Method", "SW_INSTRUMENT_SMART_PLACEMENT.html#autotoc_md675", null ],
+      [ "Tools and other requirements", "SW_INSTRUMENT_SMART_PLACEMENT.html#autotoc_md676", null ],
+      [ "Steps", "SW_INSTRUMENT_SMART_PLACEMENT.html#autotoc_md677", [
+        [ "1. Recompilation of Libraries", "SW_INSTRUMENT_SMART_PLACEMENT.html#autotoc_md678", null ],
+        [ "2. Recompilation of Application", "SW_INSTRUMENT_SMART_PLACEMENT.html#autotoc_md679", null ],
+        [ "3. Test Run / Profiling Data Generation", "SW_INSTRUMENT_SMART_PLACEMENT.html#autotoc_md680", null ],
+        [ "4. Profiling Data Extraction", "SW_INSTRUMENT_SMART_PLACEMENT.html#autotoc_md681", null ],
+        [ "5. Extracted Data Processing", "SW_INSTRUMENT_SMART_PLACEMENT.html#autotoc_md682", null ]
       ] ],
-      [ "6. Linker update related to Smart Placement", "SW_INSTRUMENT_SMART_PLACEMENT.html#autotoc_md632", null ],
-      [ "7. Rebuilding the Application", "SW_INSTRUMENT_SMART_PLACEMENT.html#autotoc_md633", null ],
-      [ "Benchmark Application", "SW_INSTRUMENT_SMART_PLACEMENT.html#autotoc_md634", null ]
+      [ "6. Linker update related to Smart Placement", "SW_INSTRUMENT_SMART_PLACEMENT.html#autotoc_md683", null ],
+      [ "7. Rebuilding the Application", "SW_INSTRUMENT_SMART_PLACEMENT.html#autotoc_md684", null ],
+      [ "Benchmark Application", "SW_INSTRUMENT_SMART_PLACEMENT.html#autotoc_md685", null ]
     ] ],
     [ "Manual Smart Placement", "MANUAL_SMART_PLACEMENT.html", [
-      [ "Introduction", "MANUAL_SMART_PLACEMENT.html#autotoc_md616", null ],
-      [ "Steps involved in applying smart placement.", "MANUAL_SMART_PLACEMENT.html#autotoc_md617", [
-        [ "Identification of function criticality", "MANUAL_SMART_PLACEMENT.html#autotoc_md618", null ],
-        [ "Priority Assignment", "MANUAL_SMART_PLACEMENT.html#autotoc_md619", null ]
+      [ "Introduction", "MANUAL_SMART_PLACEMENT.html#autotoc_md667", null ],
+      [ "Steps involved in applying smart placement.", "MANUAL_SMART_PLACEMENT.html#autotoc_md668", [
+        [ "Identification of function criticality", "MANUAL_SMART_PLACEMENT.html#autotoc_md669", null ],
+        [ "Priority Assignment", "MANUAL_SMART_PLACEMENT.html#autotoc_md670", null ]
       ] ],
-      [ "Function Annotation", "MANUAL_SMART_PLACEMENT.html#autotoc_md620", null ],
-      [ "Linker update", "MANUAL_SMART_PLACEMENT.html#autotoc_md621", null ],
-      [ "Basic Smart Placement Example", "MANUAL_SMART_PLACEMENT.html#autotoc_md622", null ]
+      [ "Function Annotation", "MANUAL_SMART_PLACEMENT.html#autotoc_md671", null ],
+      [ "Linker update", "MANUAL_SMART_PLACEMENT.html#autotoc_md672", null ],
+      [ "Basic Smart Placement Example", "MANUAL_SMART_PLACEMENT.html#autotoc_md673", null ]
     ] ],
     [ "TI Uniflash Tool", "TI_UNIFLASH_TOOL.html", [
-      [ "Introduction", "TI_UNIFLASH_TOOL.html#autotoc_md635", null ],
+      [ "Introduction", "TI_UNIFLASH_TOOL.html#autotoc_md686", null ],
       [ "Download and Install Uniflash", "TI_UNIFLASH_TOOL.html#INSTALL_UNIFLASH", null ],
       [ "Launching a Session", "TI_UNIFLASH_TOOL.html#LAUNCHING_SESSION", null ],
       [ "Programming the Device", "TI_UNIFLASH_TOOL.html#PROGRAM_THE_DEVICE", [
-        [ "JTAG Session", "TI_UNIFLASH_TOOL.html#autotoc_md636", null ],
-        [ "Serial (UART) Session", "TI_UNIFLASH_TOOL.html#autotoc_md637", null ],
-        [ "Flashing to AM261x-SOM board", "TI_UNIFLASH_TOOL.html#autotoc_md638", null ]
+        [ "JTAG Session", "TI_UNIFLASH_TOOL.html#autotoc_md687", null ],
+        [ "Serial (UART) Session", "TI_UNIFLASH_TOOL.html#autotoc_md688", null ],
+        [ "Flashing to AM261x-SOM board", "TI_UNIFLASH_TOOL.html#autotoc_md689", null ]
       ] ],
       [ "Custom Flash Support", "TI_UNIFLASH_TOOL.html#CUSTOM_FLASH", null ],
       [ "Existing Limitations", "TI_UNIFLASH_TOOL.html#LIMITATIONS", [
@@ -171,36 +171,36 @@ var TOOLS =
       [ "Troubleshooting", "TI_UNIFLASH_TOOL.html#TI_UNIFLASH_TROUBLESHOOTING", null ],
       [ "Supported File Formats", "TI_UNIFLASH_TOOL.html#SUPPORTED_FORMATS", null ],
       [ "Memory Browser and Memory Export", "TI_UNIFLASH_TOOL.html#MEMORY_BROWSER", null ],
-      [ "Additional Information", "TI_UNIFLASH_TOOL.html#autotoc_md640", null ]
+      [ "Additional Information", "TI_UNIFLASH_TOOL.html#autotoc_md691", null ]
     ] ],
     [ "Uniflash Custom Flash Writer", "TOOLS_UNIFLASH_CUSTOM_FLASHER.html", [
-      [ "Introduction", "TOOLS_UNIFLASH_CUSTOM_FLASHER.html#autotoc_md641", null ],
+      [ "Introduction", "TOOLS_UNIFLASH_CUSTOM_FLASHER.html#autotoc_md692", null ],
       [ "Supported Combinations", "TOOLS_UNIFLASH_CUSTOM_FLASHER.html#TOOLS_CUSTOM_FLASHER_COMBOS", null ],
-      [ "Steps to Configure the Application", "TOOLS_UNIFLASH_CUSTOM_FLASHER.html#autotoc_md642", null ],
-      [ "Steps to Run the Example", "TOOLS_UNIFLASH_CUSTOM_FLASHER.html#autotoc_md643", null ],
-      [ "See Also", "TOOLS_UNIFLASH_CUSTOM_FLASHER.html#autotoc_md644", null ],
-      [ "Troubleshooting", "TOOLS_UNIFLASH_CUSTOM_FLASHER.html#autotoc_md645", null ]
+      [ "Steps to Configure the Application", "TOOLS_UNIFLASH_CUSTOM_FLASHER.html#autotoc_md693", null ],
+      [ "Steps to Run the Example", "TOOLS_UNIFLASH_CUSTOM_FLASHER.html#autotoc_md694", null ],
+      [ "See Also", "TOOLS_UNIFLASH_CUSTOM_FLASHER.html#autotoc_md695", null ],
+      [ "Troubleshooting", "TOOLS_UNIFLASH_CUSTOM_FLASHER.html#autotoc_md696", null ]
     ] ],
     [ "Memory Configurator", "MEMORY_CONFIGURATOR.html", [
-      [ "Introduction", "MEMORY_CONFIGURATOR.html#autotoc_md646", null ],
-      [ "Enhanced Significance in Multi-Core Environments", "MEMORY_CONFIGURATOR.html#autotoc_md647", null ],
-      [ "Handling Violations and Common Configuration Errors", "MEMORY_CONFIGURATOR.html#autotoc_md648", null ],
-      [ "Getting Started with the Tool", "MEMORY_CONFIGURATOR.html#autotoc_md649", [
-        [ "General", "MEMORY_CONFIGURATOR.html#autotoc_md650", null ],
-        [ "Memory Region", "MEMORY_CONFIGURATOR.html#autotoc_md651", [
-          [ "Shared Memory Region Configuration", "MEMORY_CONFIGURATOR.html#autotoc_md652", null ],
-          [ "Impact of Automate MPU Setting", "MEMORY_CONFIGURATOR.html#autotoc_md653", null ]
+      [ "Introduction", "MEMORY_CONFIGURATOR.html#autotoc_md697", null ],
+      [ "Enhanced Significance in Multi-Core Environments", "MEMORY_CONFIGURATOR.html#autotoc_md698", null ],
+      [ "Handling Violations and Common Configuration Errors", "MEMORY_CONFIGURATOR.html#autotoc_md699", null ],
+      [ "Getting Started with the Tool", "MEMORY_CONFIGURATOR.html#autotoc_md700", [
+        [ "General", "MEMORY_CONFIGURATOR.html#autotoc_md701", null ],
+        [ "Memory Region", "MEMORY_CONFIGURATOR.html#autotoc_md702", [
+          [ "Shared Memory Region Configuration", "MEMORY_CONFIGURATOR.html#autotoc_md703", null ],
+          [ "Impact of Automate MPU Setting", "MEMORY_CONFIGURATOR.html#autotoc_md704", null ]
         ] ],
-        [ "Section", "MEMORY_CONFIGURATOR.html#autotoc_md654", null ],
-        [ "Default Linker Configuration", "MEMORY_CONFIGURATOR.html#autotoc_md655", null ],
-        [ "MPU Settings", "MEMORY_CONFIGURATOR.html#autotoc_md656", null ],
-        [ "Enhanced Visualization View", "MEMORY_CONFIGURATOR.html#autotoc_md657", null ],
-        [ "By-passing Sysconfig generated Linker", "MEMORY_CONFIGURATOR.html#autotoc_md658", null ]
+        [ "Section", "MEMORY_CONFIGURATOR.html#autotoc_md705", null ],
+        [ "Default Linker Configuration", "MEMORY_CONFIGURATOR.html#autotoc_md706", null ],
+        [ "MPU Settings", "MEMORY_CONFIGURATOR.html#autotoc_md707", null ],
+        [ "Enhanced Visualization View", "MEMORY_CONFIGURATOR.html#autotoc_md708", null ],
+        [ "By-passing Sysconfig generated Linker", "MEMORY_CONFIGURATOR.html#autotoc_md709", null ]
       ] ]
     ] ],
     [ "Clocktree", "CLOCKTREE.html", [
-      [ "Introduction", "CLOCKTREE.html#autotoc_md783", null ],
-      [ "Overview", "CLOCKTREE.html#autotoc_md784", null ],
+      [ "Introduction", "CLOCKTREE.html#autotoc_md834", null ],
+      [ "Overview", "CLOCKTREE.html#autotoc_md835", null ],
       [ "Switching between 500 MHz and 400 MHz in ZFG package", "CLOCKTREE.html#CLOCKTREE_VARIANT_SWITCHING", null ]
     ] ]
 ];

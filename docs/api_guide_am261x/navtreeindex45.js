@@ -127,6 +127,7 @@ var NAVTREEINDEX45 =
 "group__DRV__UART__LLD__MODULE.html#ga12fc6fd86d29776392ea13830ca9b081":[19,7,46,135],
 "group__DRV__UART__LLD__MODULE.html#ga1750bdbfd3930cacf9ca48e5a153f3c2":[19,7,46,28],
 "group__DRV__UART__LLD__MODULE.html#ga177c602cc466da1607fc3c20f291d6e6":[19,7,46,62],
+"group__DRV__UART__LLD__MODULE.html#ga1a5038c7b7ab9b9883fcda0756240da2":[19,7,46,124],
 "group__DRV__UART__LLD__MODULE.html#ga1b64d34e7816aec0224528707619fef8":[19,7,46,29],
 "group__DRV__UART__LLD__MODULE.html#ga1c327730c00b7c472bfa3901560e1398":[19,7,46,16],
 "group__DRV__UART__LLD__MODULE.html#ga1d37ef27139eda65ba7e8da0fbf4c1cc":[19,7,46,100],
@@ -144,7 +145,6 @@ var NAVTREEINDEX45 =
 "group__DRV__UART__LLD__MODULE.html#ga3c7c227b254e18a1a36469912a6bf460":[19,7,46,88],
 "group__DRV__UART__LLD__MODULE.html#ga3f4803a40e343548aa008ac082923900":[19,7,46,6],
 "group__DRV__UART__LLD__MODULE.html#ga3f77d0413d2b21dde254d067c43c0cfc":[19,7,46,34],
-"group__DRV__UART__LLD__MODULE.html#ga400457eb3815b4501338f6a9fff5a3c0":[19,7,46,125],
 "group__DRV__UART__LLD__MODULE.html#ga419f4ec8962fb682c7502ef75f8cc86d":[19,7,46,78],
 "group__DRV__UART__LLD__MODULE.html#ga41b75eb5bd755c69d656db641bf8221b":[19,7,46,131],
 "group__DRV__UART__LLD__MODULE.html#ga41df3bcf2565555559b4efb58a2a4e9d":[19,7,46,74],
@@ -215,7 +215,6 @@ var NAVTREEINDEX45 =
 "group__DRV__UART__LLD__MODULE.html#gaa008808a29b7becc5f249a607c684941":[19,7,46,49],
 "group__DRV__UART__LLD__MODULE.html#gaa01bc8a65f364b5d4b5ef5a718a4376c":[19,7,46,154],
 "group__DRV__UART__LLD__MODULE.html#gaa0c5fd1cd1203e678d2b68c9c1e83ad5":[19,7,46,21],
-"group__DRV__UART__LLD__MODULE.html#gaa2a3e1b61fddff2c5cf3c3d384cbd11f":[19,7,46,124],
 "group__DRV__UART__LLD__MODULE.html#gaa2e92b25289b82ccca3dc5f13ccc8a8a":[19,7,46,96],
 "group__DRV__UART__LLD__MODULE.html#gaa3a55649600ffc6d0330b6fd5e41047c":[19,7,46,90],
 "group__DRV__UART__LLD__MODULE.html#gaa3d00db5689581dd66b526b4d32ae709":[19,7,46,151],
@@ -249,5 +248,6 @@ var NAVTREEINDEX45 =
 "group__DRV__UART__LLD__MODULE.html#gad71ad0a2843a684e37da6529dcbe27ae":[19,7,46,15],
 "group__DRV__UART__LLD__MODULE.html#gad935c8ea716cdab74235982cc8feca0d":[19,7,46,126],
 "group__DRV__UART__LLD__MODULE.html#gada620b673241eb6335a71e75da291716":[19,7,46,13],
+"group__DRV__UART__LLD__MODULE.html#gadd3fb9e6d590f543df718a95f6eaae55":[19,7,46,125],
 "group__DRV__UART__LLD__MODULE.html#gade5024077937c3e8933a400f42da11b3":[19,7,46,83]
 };

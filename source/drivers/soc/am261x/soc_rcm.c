@@ -69,7 +69,7 @@ const SOC_RcmADPLLJConfig_t gADPLLJConfigTbl[] =
         .M2 = 1U,
         .M = 200U,
         .FracM = 0U,
-        .SD = 2U,
+        .SD = 4U, /* Errata i2389: SD must be 4 for PLL locked below 1 GHz */
     },
     /* ETH_900_25MHz */
     {
@@ -91,7 +91,7 @@ const SOC_RcmADPLLJConfig_t gADPLLJConfigTbl[] =
         .FracM = 0U,
         .SD = 4U,
     },
-    /* PER_1000_25MHz */
+    /* CORE/PER_1000_25MHz */
     {
         .Finp = 25U,
         .N = 9U,
@@ -101,7 +101,7 @@ const SOC_RcmADPLLJConfig_t gADPLLJConfigTbl[] =
         .FracM = 0U,
         .SD = 4U,
     },
-    /* PER_2000_25MHz */
+    /* CORE/PER_2000_25MHz */
     {
         .Finp = 25U,
         .N = 9U,
@@ -1375,15 +1375,16 @@ static void SOC_rcmProgPllPerDivider (uint8_t inputClockDiv , uint8_t divider,
  *  @n
  *      This API Configure the Dividers and Multipliers for Core/DSP PLL
  *
- *  @param[in]  trimVal
- *      Trim value for the PLL
+ *  @param[in]  foutMHz
+ *      Output frequency of the Core PLL in MHz
  *  @retval     None
  */
-static void SOC_rcmConfigurePllCore (void)
+static void SOC_rcmConfigurePllCore (uint32_t foutMHz)
 {
     volatile uint32_t *ptrClkCtrl, *ptrTenable, *ptrTenableDiv, *ptrPllStatus;
     CSL_top_rcmRegs *ptrTopRCMRegs;
     uint8_t phaseLockStatus;
+    uint32_t selFreqDco;
 
     /* Core PLL settings */
     ptrTopRCMRegs = SOC_rcmGetBaseAddressTOPRCM ();
@@ -1393,11 +1394,14 @@ static void SOC_rcmConfigurePllCore (void)
     ptrTenableDiv = &(ptrTopRCMRegs->PLL_CORE_TENABLEDIV);
     ptrPllStatus  = &(ptrTopRCMRegs->PLL_CORE_STATUS);
 
-    /* program CLKDCOLDOEN[29] = 1, IDLE[23] = 0, CLKDCOLDOPWDNZ[17] = 1, SELFREQDCO[12:10] = 4 */
+    /* Errata i2389: for PLL locked below 1 GHz, SELFREQDCO must be 2 */
+    selFreqDco = (foutMHz < 1000U) ? 0x2U : 0x4U;
+
+    /* program CLKDCOLDOEN[29] = 1, IDLE[23] = 0, CLKDCOLDOPWDNZ[17] = 1, SELFREQDCO[12:10] = selFreqDco */
     *ptrClkCtrl = SOC_rcmInsert8 (*ptrClkCtrl, 29U, 29U, 0x1U);
     *ptrClkCtrl = SOC_rcmInsert8 (*ptrClkCtrl, 23U, 23U, 0x0U);
     *ptrClkCtrl = SOC_rcmInsert8 (*ptrClkCtrl, 17U, 17U, 0x1U);
-    *ptrClkCtrl = SOC_rcmInsert8 (*ptrClkCtrl, 12U, 10U, 0x4U);
+    *ptrClkCtrl = SOC_rcmInsert8 (*ptrClkCtrl, 12U, 10U, selFreqDco);
 
 
     /* Soft reset Pll. Not required */
@@ -2095,7 +2099,7 @@ void SOC_rcmCoreApllConfig(SOC_RcmPllFoutFreqId outFreqId, SOC_RcmPllHsDivOutCon
                                 adplljCfg->SD);
         }
         /* Configure and Lock Core PLL */
-        SOC_rcmConfigurePllCore ();
+        SOC_rcmConfigurePllCore (adplljCfg->Fout);
 
         SOC_rcmCoreApllHSDivConfig(outFreqId, hsDivCfg);
     }

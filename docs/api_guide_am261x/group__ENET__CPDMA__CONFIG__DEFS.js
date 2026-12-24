@@ -1,13 +1,13 @@
 var group__ENET__CPDMA__CONFIG__DEFS =
 [
-    [ "On PC1", "EXAMPLES_ENET_CPSW_TSN_GPTP_BRIDGE.html#autotoc_md3243", null ],
-    [ "On PC2", "EXAMPLES_ENET_CPSW_TSN_GPTP_BRIDGE.html#autotoc_md3244", null ],
-    [ "Packet Processing", "EXAMPLES_ENET_CPSW_INDUSTRIAL_APP.html#autotoc_md3196", null ],
-    [ "On PC1", "EXAMPLES_ENET_CPSW_TSN_GPTP_BRIDGE.html#autotoc_md3243", null ],
-    [ "On PC2", "EXAMPLES_ENET_CPSW_TSN_GPTP_BRIDGE.html#autotoc_md3244", null ],
-    [ "DFU Download", "EXAMPLES_USB_DFU.html#autotoc_md3764", null ],
-    [ "DFU Upload", "EXAMPLES_USB_DFU.html#autotoc_md3765", null ],
-    [ "NCM Download", "EXAMPLES_USB_NCM.html#autotoc_md3773", null ],
+    [ "On PC1", "EXAMPLES_ENET_CPSW_TSN_GPTP_BRIDGE.html#autotoc_md3294", null ],
+    [ "On PC2", "EXAMPLES_ENET_CPSW_TSN_GPTP_BRIDGE.html#autotoc_md3295", null ],
+    [ "Packet Processing", "EXAMPLES_ENET_CPSW_INDUSTRIAL_APP.html#autotoc_md3247", null ],
+    [ "On PC1", "EXAMPLES_ENET_CPSW_TSN_GPTP_BRIDGE.html#autotoc_md3294", null ],
+    [ "On PC2", "EXAMPLES_ENET_CPSW_TSN_GPTP_BRIDGE.html#autotoc_md3295", null ],
+    [ "DFU Download", "EXAMPLES_USB_DFU.html#autotoc_md3815", null ],
+    [ "DFU Upload", "EXAMPLES_USB_DFU.html#autotoc_md3816", null ],
+    [ "NCM Download", "EXAMPLES_USB_NCM.html#autotoc_md3824", null ],
     [ "EnetCpdma_OpenTxChPrms", "structEnetCpdma__OpenTxChPrms.html", [
       [ "hEnet", "structEnetCpdma__OpenTxChPrms.html#a2eda8a58f7e15c88551ad34de897369f", null ],
       [ "chNum", "structEnetCpdma__OpenTxChPrms.html#a97ef204e1173c3217f2896360b3ca92b", null ],

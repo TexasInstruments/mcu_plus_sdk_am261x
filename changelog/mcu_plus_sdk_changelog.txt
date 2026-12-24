@@ -1133731,3 +1133731,40 @@ Date:   Tue Dec 22 17:16:27 2026 +0530
  docs_src/docs/api_guide/main_page/main_page.md | 4 ++--
  1 file changed, 2 insertions(+), 2 deletions(-)
 
+========================================
+Changes from build on 2026-12-24 21:53:31
+Previous commit: 2059cd15353e714bdbbbc0d303b575756ed3fe0d
+Current commit: 7ed520cdab7f749eaeb6087d8a3feccbdd909999
+========================================
+
+commit 7ed520cdab7f749eaeb6087d8a3feccbdd909999
+Author: BensenBernard <b-bernard@ti.com>
+Date:   Thu Dec 17 15:42:19 2026 +0530
+
+    am261x: soc: Fix PLL configuration Errata i2389
+    
+    - Fix PLL configuration in soc rcm to handle Errata i2389
+    - Change SELFREQDCO based on PLL clock value
+    - Update release notes to include errata column
+    
+    Fixes: MCUSDK-16132
+    
+    Signed-off-by: Bensen Bernard <b-bernard@ti.com>
+
+ docs_src/docs/api_guide/device/am261x/release_notes.cfg              |    1 +
+ docs_src/docs/api_guide/device/am261x/release_notes.md               |    1 +
+ docs_src/docs/api_guide/device/am261x/release_notes_26_01_01_LTS.md  | 1412 ++++++++++++++++++++++++++++++++++++++++++
+ docs_src/docs/api_guide/device/am261x/release_notes_27_00_00_STS.md  |    6 +
+ docs_src/docs/api_guide/device/am263px/release_notes.cfg             |    1 +
+ docs_src/docs/api_guide/device/am263px/release_notes.md              |    1 +
+ docs_src/docs/api_guide/device/am263px/release_notes_26_01_01_LTS.md | 1194 +++++++++++++++++++++++++++++++++++
+ docs_src/docs/api_guide/device/am263px/release_notes_27_00_00_STS.md |    6 +
+ docs_src/docs/api_guide/device/am263x/release_notes.cfg              |    1 +
+ docs_src/docs/api_guide/device/am263x/release_notes.md               |    1 +
+ docs_src/docs/api_guide/device/am263x/release_notes_26_01_01_LTS.md  | 1153 ++++++++++++++++++++++++++++++++++
+ docs_src/docs/api_guide/device/am263x/release_notes_27_00_00_STS.md  |    6 +
+ source/drivers/soc/am261x/soc_rcm.c                                  |   22 +-
+ source/drivers/soc/am263px/soc_rcm.c                                 |   27 +-
+ source/drivers/soc/am263x/soc_rcm.c                                  |   27 +-
+ 15 files changed, 3836 insertions(+), 23 deletions(-)
+

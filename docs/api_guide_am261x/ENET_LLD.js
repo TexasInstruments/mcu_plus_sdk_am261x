@@ -3,9 +3,9 @@ var ENET_LLD =
     [ "Enet LLD Introduction", "enetlld_top.html", [
       [ "Introduction", "enetlld_top.html#enetlld_intro", null ],
       [ "Application Programming Interface", "enetlld_top.html#enetlld_api_overview", [
-        [ "Control path API", "enetlld_top.html#autotoc_md1438", null ],
-        [ "Data path (DMA) API", "enetlld_top.html#autotoc_md1439", null ],
-        [ "Life cycle of an Enet LLD based application", "enetlld_top.html#autotoc_md1440", null ]
+        [ "Control path API", "enetlld_top.html#autotoc_md1489", null ],
+        [ "Data path (DMA) API", "enetlld_top.html#autotoc_md1490", null ],
+        [ "Life cycle of an Enet LLD based application", "enetlld_top.html#autotoc_md1491", null ]
       ] ],
       [ "Enet Peripherals", "enetlld_top.html#enetlld_enetpers", [
         [ "CPSW Peripheral", "enetlld_top.html#enetper_cpsw", null ]
@@ -42,8 +42,8 @@ var ENET_LLD =
         [ "Init Sequence", "enet_integration_guide_top.html#enet_init_sequence", null ],
         [ "Peripheral Open Sequence", "enet_integration_guide_top.html#enet_open_sequence", null ],
         [ "Port Open Sequence", "enet_integration_guide_top.html#enet_openport_sequence", [
-          [ "MAC-PHY link", "enet_integration_guide_top.html#autotoc_md1441", null ],
-          [ "MAC-to-MAC link", "enet_integration_guide_top.html#autotoc_md1442", null ]
+          [ "MAC-PHY link", "enet_integration_guide_top.html#autotoc_md1492", null ],
+          [ "MAC-to-MAC link", "enet_integration_guide_top.html#autotoc_md1493", null ]
         ] ],
         [ "Packet Send/Receive Sequence", "enet_integration_guide_top.html#enet_pktrxtx_sequence", null ],
         [ "IOCTL Sequence", "enet_integration_guide_top.html#enet_ioctl_sequence", null ],
@@ -54,63 +54,63 @@ var ENET_LLD =
       ] ]
     ] ],
     [ "MDIO Manual Mode Enablement", "enetmdio_manualmode.html", [
-      [ "Workaround for details errata i2329-MDIO interface corruption and its impact:", "enetmdio_manualmode.html#autotoc_md1444", null ],
-      [ "Limitations", "enetmdio_manualmode.html#autotoc_md1445", null ],
-      [ "Not supported MDIO IOCTL APIs in MDIO Manual mode", "enetmdio_manualmode.html#autotoc_md1446", null ]
+      [ "Workaround for details errata i2329-MDIO interface corruption and its impact:", "enetmdio_manualmode.html#autotoc_md1495", null ],
+      [ "Limitations", "enetmdio_manualmode.html#autotoc_md1496", null ],
+      [ "Not supported MDIO IOCTL APIs in MDIO Manual mode", "enetmdio_manualmode.html#autotoc_md1497", null ]
     ] ],
     [ "MDIO PHY Register Access - Clause45 Support", "enet_mdio_clause45_support.html", [
-      [ "Overview", "enet_mdio_clause45_support.html#autotoc_md1447", null ],
-      [ "Background", "enet_mdio_clause45_support.html#autotoc_md1448", [
-        [ "Clause 22 v/s Clause 45", "enet_mdio_clause45_support.html#autotoc_md1449", null ],
-        [ "MMD (Management/MDIO Manageable Device) : Required for Clause45 support", "enet_mdio_clause45_support.html#autotoc_md1450", null ]
+      [ "Overview", "enet_mdio_clause45_support.html#autotoc_md1498", null ],
+      [ "Background", "enet_mdio_clause45_support.html#autotoc_md1499", [
+        [ "Clause 22 v/s Clause 45", "enet_mdio_clause45_support.html#autotoc_md1500", null ],
+        [ "MMD (Management/MDIO Manageable Device) : Required for Clause45 support", "enet_mdio_clause45_support.html#autotoc_md1501", null ]
       ] ],
-      [ "Implementation Requirements", "enet_mdio_clause45_support.html#autotoc_md1451", null ],
-      [ "Implementation Steps", "enet_mdio_clause45_support.html#autotoc_md1452", [
-        [ "Step-1: Modify PHY Driver code with the MMD register as an input argument", "enet_mdio_clause45_support.html#autotoc_md1453", null ],
-        [ "Step-2: Update EnetPhy Configuration", "enet_mdio_clause45_support.html#autotoc_md1454", null ],
-        [ "Step-3: Common PHY registers access, such as PHY alive, PHY link status, etc uses Clause 22 in order to suport backward compatibility. Replace them with Clause 45 support", "enet_mdio_clause45_support.html#autotoc_md1455", null ]
+      [ "Implementation Requirements", "enet_mdio_clause45_support.html#autotoc_md1502", null ],
+      [ "Implementation Steps", "enet_mdio_clause45_support.html#autotoc_md1503", [
+        [ "Step-1: Modify PHY Driver code with the MMD register as an input argument", "enet_mdio_clause45_support.html#autotoc_md1504", null ],
+        [ "Step-2: Update EnetPhy Configuration", "enet_mdio_clause45_support.html#autotoc_md1505", null ],
+        [ "Step-3: Common PHY registers access, such as PHY alive, PHY link status, etc uses Clause 22 in order to suport backward compatibility. Replace them with Clause 45 support", "enet_mdio_clause45_support.html#autotoc_md1506", null ]
       ] ],
-      [ "Detailed API Reference", "enet_mdio_clause45_support.html#autotoc_md1456", [
-        [ "Clause 45 Read Operation", "enet_mdio_clause45_support.html#autotoc_md1457", null ],
-        [ "Clause 45 Write Operation", "enet_mdio_clause45_support.html#autotoc_md1458", null ],
-        [ "Clause 45 Read-Modify-Write Operation", "enet_mdio_clause45_support.html#autotoc_md1459", null ]
+      [ "Detailed API Reference", "enet_mdio_clause45_support.html#autotoc_md1507", [
+        [ "Clause 45 Read Operation", "enet_mdio_clause45_support.html#autotoc_md1508", null ],
+        [ "Clause 45 Write Operation", "enet_mdio_clause45_support.html#autotoc_md1509", null ],
+        [ "Clause 45 Read-Modify-Write Operation", "enet_mdio_clause45_support.html#autotoc_md1510", null ]
       ] ],
-      [ "Key Parameters Explained", "enet_mdio_clause45_support.html#autotoc_md1460", null ],
-      [ "Current Limitations", "enet_mdio_clause45_support.html#autotoc_md1461", null ],
-      [ "Summary", "enet_mdio_clause45_support.html#autotoc_md1462", null ],
-      [ "Limitations", "enet_mdio_clause45_support.html#autotoc_md1463", null ]
+      [ "Key Parameters Explained", "enet_mdio_clause45_support.html#autotoc_md1511", null ],
+      [ "Current Limitations", "enet_mdio_clause45_support.html#autotoc_md1512", null ],
+      [ "Summary", "enet_mdio_clause45_support.html#autotoc_md1513", null ],
+      [ "Limitations", "enet_mdio_clause45_support.html#autotoc_md1514", null ]
     ] ],
     [ "ENET IET Frame Pre-emption userguide", "enet_iet_userguide.html", [
-      [ "Introduction", "enet_iet_userguide.html#autotoc_md1464", [
-        [ "IEEE 802.1Qbu IET", "enet_iet_userguide.html#autotoc_md1465", null ]
+      [ "Introduction", "enet_iet_userguide.html#autotoc_md1515", [
+        [ "IEEE 802.1Qbu IET", "enet_iet_userguide.html#autotoc_md1516", null ]
       ] ],
-      [ "IET Architecture", "enet_iet_userguide.html#autotoc_md1466", null ],
-      [ "Enet LLD API", "enet_iet_userguide.html#autotoc_md1467", null ],
-      [ "Limitations", "enet_iet_userguide.html#autotoc_md1468", null ]
+      [ "IET Architecture", "enet_iet_userguide.html#autotoc_md1517", null ],
+      [ "Enet LLD API", "enet_iet_userguide.html#autotoc_md1518", null ],
+      [ "Limitations", "enet_iet_userguide.html#autotoc_md1519", null ]
     ] ],
     [ "Ethernet Performance on AM261x", "enetlld_performance.html", [
-      [ "Introduction", "enetlld_performance.html#autotoc_md1482", null ],
-      [ "Setup Details", "enetlld_performance.html#autotoc_md1483", null ],
-      [ "Library Memory Footprint - Cpsw, Lwip, Gptp", "enetlld_performance.html#autotoc_md1484", [
-        [ "Library Sizes - Per usecase (Without LTO)", "enetlld_performance.html#autotoc_md1485", null ]
+      [ "Introduction", "enetlld_performance.html#autotoc_md1533", null ],
+      [ "Setup Details", "enetlld_performance.html#autotoc_md1534", null ],
+      [ "Library Memory Footprint - Cpsw, Lwip, Gptp", "enetlld_performance.html#autotoc_md1535", [
+        [ "Library Sizes - Per usecase (Without LTO)", "enetlld_performance.html#autotoc_md1536", null ]
       ] ],
-      [ "Layer 2 Performance", "enetlld_performance.html#autotoc_md1486", [
-        [ "Configuration Details", "enetlld_performance.html#autotoc_md1487", null ],
-        [ "Layer 2 Latency", "enetlld_performance.html#autotoc_md1488", [
-          [ "Layer-2 Hardware Switching Latency for CPSW", "enetlld_performance.html#autotoc_md1489", null ],
-          [ "Test Setup", "enetlld_performance.html#autotoc_md1490", null ],
-          [ "CPSW Latency for RGMII", "enetlld_performance.html#autotoc_md1491", null ]
+      [ "Layer 2 Performance", "enetlld_performance.html#autotoc_md1537", [
+        [ "Configuration Details", "enetlld_performance.html#autotoc_md1538", null ],
+        [ "Layer 2 Latency", "enetlld_performance.html#autotoc_md1539", [
+          [ "Layer-2 Hardware Switching Latency for CPSW", "enetlld_performance.html#autotoc_md1540", null ],
+          [ "Test Setup", "enetlld_performance.html#autotoc_md1541", null ],
+          [ "CPSW Latency for RGMII", "enetlld_performance.html#autotoc_md1542", null ]
         ] ]
       ] ],
-      [ "gPTP Performance", "enetlld_performance.html#autotoc_md1492", null ],
-      [ "TCP/IP Performance", "enetlld_performance.html#autotoc_md1493", [
-        [ "Configuration Details", "enetlld_performance.html#autotoc_md1494", [
-          [ "TCP Throughput", "enetlld_performance.html#autotoc_md1495", null ],
-          [ "UDP Throughput", "enetlld_performance.html#autotoc_md1496", null ]
+      [ "gPTP Performance", "enetlld_performance.html#autotoc_md1543", null ],
+      [ "TCP/IP Performance", "enetlld_performance.html#autotoc_md1544", [
+        [ "Configuration Details", "enetlld_performance.html#autotoc_md1545", [
+          [ "TCP Throughput", "enetlld_performance.html#autotoc_md1546", null ],
+          [ "UDP Throughput", "enetlld_performance.html#autotoc_md1547", null ]
         ] ]
       ] ],
       [ "XIP Performance", "enetlld_performance.html#networking_xip_performance", null ],
-      [ "See Also", "enetlld_performance.html#autotoc_md1497", null ]
+      [ "See Also", "enetlld_performance.html#autotoc_md1548", null ]
     ] ],
     [ "Enet EST/TAS Support", "enet_tas_top.html", [
       [ "Introduction", "enet_tas_top.html#enet_est_intro", [
@@ -148,7 +148,7 @@ var ENET_LLD =
     ] ],
     [ "Ethernet Add-on Boards", "ETHERNET_ADDON_BOARDS_TOP.html", [
       [ "Introduction", "ETHERNET_ADDON_BOARDS_TOP.html#ethernet_addon_boards_intro", [
-        [ "Important Usage Guidelines", "ETHERNET_ADDON_BOARDS_TOP.html#autotoc_md1476", null ]
+        [ "Important Usage Guidelines", "ETHERNET_ADDON_BOARDS_TOP.html#autotoc_md1527", null ]
       ] ]
     ] ],
     [ "Software modification needeed to use Rev-E1 and Rev-E2 version of LP-AM261 EVM", "AM261X_LP_E1_E2_SUPPORT.html", null ],
